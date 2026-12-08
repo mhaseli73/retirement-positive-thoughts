@@ -1,0 +1,17 @@
+# Environment variables and credentials
+.env
+client_secrets.json
+token.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated output: retain history and background music
+output/*
+!output/decision_history.json
+!output/bgm*.mp3
+
+# Temporary files
+temp/
