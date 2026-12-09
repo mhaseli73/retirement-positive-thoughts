@@ -1,0 +1,601 @@
+{
+  "id": "finance_007",
+  "enabled": true,
+  "title": "When Someone You Love Is Gone: Finding a New Rhythm After Loss in Retirement",
+  "theme": "Retirement Living",
+  "topic_angle": "Acknowledging grief after the death of a spouse or close peer while finding gentle routines and support without prescribing a timetable.",
+  "style": "story",
+  "thumb_text": "LIFE AFTER LOSS",
+  "thumb_highlight": "LOSS",
+  "long": {
+    "title": "When Someone You Love Is Gone: Finding a New Rhythm After Loss in Retirement",
+    "narration": "The second cup remains in the cupboard, the familiar chair is empty, and the quiet of the morning feels different now. When a spouse or close friend dies, ordinary routines can become reminders of the person who is no longer there. Retirement may make that absence more visible because shared time and familiar companionship can have shaped much of the day. Grief does not follow a tidy schedule, and there is no single correct way to respond to loss. Some days may feel manageable; another day, an ordinary song, place, or household task may bring the sadness close again. That change does not mean you are moving backwards or failing to cope. It reflects the way memories and attachment remain part of daily life after someone has died. Give yourself permission to acknowledge the loss without demanding that every day become productive or positive. Practical routines can help provide a little steadiness, especially when decisions and household tasks feel unusually difficult. Begin with basics that make the day easier: getting dressed, preparing a simple meal, opening the curtains, or stepping outside. These actions do not remove grief, but they can create a gentle framework when motivation is low. Consider keeping one familiar ritual that honours the person, such as making their favourite tea or looking through photographs at a chosen time. Other rituals may need to change because they are too painful or no longer fit your circumstances. You can decide gradually; there is no obligation to preserve every tradition exactly as it was. Reach out to one trusted person and be specific about what would help. Instead of saying only that you are struggling, you might ask for company during a walk or help with an errand. People sometimes want to support someone who is grieving but do not know what to offer. A clear request can make it easier for them to respond. If this reflection is useful, consider liking the video and subscribing for more compassionate retirement conversations. Support groups for bereavement can also provide a place to speak with people who understand the experience from the inside. Some people prefer a close friend, a community group, or a qualified grief counsellor; the right support differs from person to person. If grief feels overwhelming, persists in a way that makes daily life unmanageable, or you feel unsafe, seek help from an appropriate professional or local support service. Try not to make major life decisions in the most intense moments unless practical safety or urgent needs require action. Give yourself time to understand new routines, finances, household responsibilities, and the kind of support you may need. Relationships with family and friends may shift as others try to help, sometimes well and sometimes awkwardly. You can appreciate care while explaining that you need listening rather than advice, or company rather than conversation. Loneliness may be especially strong in the evenings, on anniversaries, or during holidays that once belonged to two people. Planning a gentle contact or activity around those times can make them less isolating, even if the sadness remains. Eventually, some people discover new interests or relationships alongside their memories, not as replacements for the person they lost. Finding moments of enjoyment does not diminish love, and continuing to grieve does not mean life has stopped. Your next chapter does not need to erase the previous one; it can carry its influence in a different form. Take the next day in manageable pieces, and let support come from more than one place. Leave a comment only if you feel comfortable sharing; what kind of support has helped you through a difficult change? Thank you for spending this time with this channel; subscribe if you would like more thoughtful conversations about life after retirement.",
+    "description": "The death of a spouse or close friend can change the texture of retirement. Familiar routines may suddenly feel painful, quiet moments may become heavier, and ordinary tasks can require more effort. Grief is personal, and it does not follow a fixed timetable.\n\nThis video offers a compassionate, non-clinical look at finding a gentle rhythm after loss. It considers small daily routines, meaningful rituals, asking trusted people for specific help, bereavement groups, and the possibility of professional support when grief feels overwhelming or daily life becomes unmanageable. It does not suggest that a new interest or relationship should replace the person who died. Instead, it recognises that memories and new experiences can exist together. Viewers are encouraged to move at their own pace and seek appropriate support when needed.",
+    "tags": [
+      "retirement",
+      "retirement lifestyle",
+      "healthy aging",
+      "acknowledging grief after the death of a spouse or close peer while finding gentle routines and support without prescribing a timetable.",
+      "life after 60",
+      "senior wellbeing"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "The second cup remains in the cupboard, the familiar chair is empty, and the quiet of the morning feels different now.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "When a spouse or close friend dies, ordinary routines can become reminders of the person who is no longer there.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Retirement may make that absence more visible because shared time and familiar companionship can have shaped much of the day.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "opening curtains in the morning",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Grief does not follow a tidy schedule, and there is no single correct way to respond to loss.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "making tea in a quiet kitchen",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Some days may feel manageable; another day, an ordinary song, place, or household task may bring the sadness close again.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking slowly in a garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "That change does not mean you are moving backwards or failing to cope.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "speaking with a trusted friend on a porch",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "It reflects the way memories and attachment remain part of daily life after someone has died.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking through a family photo album",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Give yourself permission to acknowledge the loss without demanding that every day become productive or positive.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window at dusk",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Practical routines can help provide a little steadiness, especially when decisions and household tasks feel unusually difficult.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Begin with basics that make the day easier: getting dressed, preparing a simple meal, opening the curtains, or stepping outside.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "These actions do not remove grief, but they can create a gentle framework when motivation is low.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "opening curtains in the morning",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Consider keeping one familiar ritual that honours the person, such as making their favourite tea or looking through photographs at a chosen time.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "making tea in a quiet kitchen",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Other rituals may need to change because they are too painful or no longer fit your circumstances.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking slowly in a garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "You can decide gradually; there is no obligation to preserve every tradition exactly as it was.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "speaking with a trusted friend on a porch",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Reach out to one trusted person and be specific about what would help.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking through a family photo album",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Instead of saying only that you are struggling, you might ask for company during a walk or help with an errand.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window at dusk",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "People sometimes want to support someone who is grieving but do not know what to offer.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "A clear request can make it easier for them to respond.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "If this reflection is useful, consider liking the video and subscribing for more compassionate retirement conversations.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "opening curtains in the morning",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Support groups for bereavement can also provide a place to speak with people who understand the experience from the inside.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "making tea in a quiet kitchen",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Some people prefer a close friend, a community group, or a qualified grief counsellor; the right support differs from person to person.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking slowly in a garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "If grief feels overwhelming, persists in a way that makes daily life unmanageable, or you feel unsafe, seek help from an appropriate professional or local support service.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "speaking with a trusted friend on a porch",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Try not to make major life decisions in the most intense moments unless practical safety or urgent needs require action.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking through a family photo album",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Give yourself time to understand new routines, finances, household responsibilities, and the kind of support you may need.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window at dusk",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Relationships with family and friends may shift as others try to help, sometimes well and sometimes awkwardly.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "You can appreciate care while explaining that you need listening rather than advice, or company rather than conversation.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Loneliness may be especially strong in the evenings, on anniversaries, or during holidays that once belonged to two people.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "opening curtains in the morning",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Planning a gentle contact or activity around those times can make them less isolating, even if the sadness remains.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "making tea in a quiet kitchen",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Eventually, some people discover new interests or relationships alongside their memories, not as replacements for the person they lost.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking slowly in a garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Finding moments of enjoyment does not diminish love, and continuing to grieve does not mean life has stopped.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "speaking with a trusted friend on a porch",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Your next chapter does not need to erase the previous one; it can carry its influence in a different form.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking through a family photo album",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Take the next day in manageable pieces, and let support come from more than one place.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window at dusk",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Leave a comment only if you feel comfortable sharing; what kind of support has helped you through a difficult change?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Thank you for spending this time with this channel; subscribe if you would like more thoughtful conversations about life after retirement.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_person",
+      "action": "photorealistic older adult positioned on the right side of a horizontal 16:9 frame, thoughtful expression, uncluttered negative space on the left for large text",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Grief After Retirement: You Do Not Have to Rush Your Next Chapter",
+    "narration": "The empty chair can make an ordinary morning feel completely unfamiliar. After losing a spouse or close friend, even familiar routines may carry a new weight. Grief has no fixed timetable, and a difficult day does not mean you are moving backwards. Start with one gentle routine: prepare a meal, open the curtains, or step outside. Ask someone you trust for specific support, such as company on a walk or help with an errand. Enjoying a moment later does not mean you have forgotten the person you lost. Support can come from friends, groups, family, or a qualified professional when needed. The full video on this channel explores this subject with care. Follow for more retirement conversations.",
+    "description": "Grief can make ordinary routines feel unfamiliar, especially after retirement. This short offers a gentle reminder that there is no fixed timetable and that support can begin with one manageable step.",
+    "tags": [
+      "retirement",
+      "life after 60",
+      "retirement advice",
+      "shorts",
+      "senior wellbeing"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "The empty chair can make an ordinary morning feel completely unfamiliar.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "making tea in a quiet kitchen",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "After losing a spouse or close friend, even familiar routines may carry a new weight.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking slowly in a garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Grief has no fixed timetable, and a difficult day does not mean you are moving backwards.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "speaking with a trusted friend on a porch",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Start with one gentle routine: prepare a meal, open the curtains, or step outside.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking through a family photo album",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Ask someone you trust for specific support, such as company on a walk or help with an errand.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window at dusk",
+          "expression": "peaceful",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Enjoying a moment later does not mean you have forgotten the person you lost.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting beside an empty chair in a quiet room",
+          "expression": "sad",
+          "background": "room",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Support can come from friends, groups, family, or a qualified professional when needed.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "holding a photograph with a tender expression",
+          "expression": "sad",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "The full video on this channel explores this subject with care. Follow for more retirement conversations.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "opening curtains in the morning",
+          "expression": "tired",
+          "background": "bedroom",
+          "objects": [
+            "window"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_person",
+      "action": "vertical 9:16 photorealistic close-up portrait with one relevant everyday object and a clear emotional expression",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  }
+}

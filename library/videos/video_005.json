@@ -1,0 +1,633 @@
+{
+  "id": "finance_005",
+  "enabled": true,
+  "title": "The Retirement Spending Trap: Why You May Feel Guilty Enjoying the Money You Saved",
+  "theme": "Retirement Living",
+  "topic_angle": "Balancing caution and enjoyment in retirement spending, distinguishing thoughtful planning from automatic guilt without giving individual financial advice.",
+  "style": "problem_solution",
+  "thumb_text": "SPEND WITHOUT GUILT",
+  "thumb_highlight": "GUILT",
+  "long": {
+    "title": "The Retirement Spending Trap: Why You May Feel Guilty Enjoying the Money You Saved",
+    "narration": "You are on holiday, looking at the menu, and hesitate over a modest treat even though you planned carefully for this trip. After years of saving, spending can feel uncomfortable precisely because restraint became a habit that once protected your future. Retirement changes the purpose of money: savings may now support everyday needs as well as experiences you value. That shift can create tension between wanting to enjoy life and worrying that every purchase reduces future security. The answer is not to spend freely or to ignore legitimate financial limits. It is to distinguish a considered decision from a reflexive feeling of guilt that appears whenever money leaves your account. Some people continue living by the rules they used while preparing for retirement, even when circumstances and priorities have changed. Others feel pressure to make every remaining year count, which can turn enjoyment into another source of anxiety. A useful starting point is to understand the spending plan you already have, including regular costs, reserves, and known commitments. If the plan is unclear, a qualified financial professional can help review it in light of your own circumstances. This video is about the emotional side of spending, not a recommendation about how much any person should withdraw or invest. Once you understand the boundaries of your plan, it may be easier to identify a realistic amount for discretionary enjoyment. That amount might support a hobby, meals with friends, a short trip, or a small comfort that makes ordinary life better. Giving enjoyment a place in the plan can make it feel intentional rather than like a failure of discipline. Consider the difference between a purchase that reflects your values and one made mainly from pressure or comparison. A neighbour's travel schedule is not a measure of whether your retirement is being lived correctly. Nor does a quiet, inexpensive week mean you are wasting the opportunities you worked hard to create. If this conversation is useful, consider liking the video and subscribing for more balanced retirement guidance. Try pausing before a purchase and asking three simple questions: does it fit the plan, does it matter to me, and can I afford it? If the answer is unclear, wait and gather information rather than deciding through either fear or impulse. Shared experiences can be meaningful without being expensive: a picnic, a local concert, or a visit to a nearby garden. Some costs are worth paying for convenience, accessibility, or time with people you care about. Other purchases may bring only a brief lift, especially when they are driven by boredom or social pressure. Noticing the difference helps you spend in line with what you value rather than following a fixed rule about frugality. Talk with a partner about what each of you wants money to make possible, because comfort and enjoyment may mean different things. Keep important financial decisions separate from emotional moments, and avoid making large commitments simply to prove that you are enjoying retirement. Your plan may need review as circumstances change; that is a reason to seek updated information, not to feel ashamed. Remember that money is a resource, not a scorecard for how well you have lived. Being careful can remain a strength while leaving room for pleasure, generosity, and memorable experiences. The aim is not to use every available dollar, but to avoid letting old habits automatically veto every reasonable joy. Choose one modest experience that fits your circumstances and plan it without apologising for wanting it. Then return to your ordinary routines, knowing that thoughtful enjoyment and responsible planning can exist together. Retirement spending is personal, and the right balance depends on resources, needs, health, family, and priorities. Leave a comment about what makes spending feel difficult or meaningful in this stage of life. Next time, we will explore how to keep learning and mentally engaged through ordinary activities after retirement.",
+    "description": "Many people spend decades preparing financially for retirement, only to feel uneasy when it is finally time to use the money they saved. A modest meal, a hobby, or a short trip can trigger guilt even when it has been considered and planned.\n\nThis video explores the emotional habits behind that hesitation and the difference between responsible caution and automatically rejecting enjoyment. It discusses understanding an existing spending plan, identifying experiences that reflect personal values, avoiding comparison with neighbours, and talking openly with a partner about priorities. It does not tell viewers how much to spend, withdraw, or invest; individual circumstances differ, and personal financial decisions may require qualified guidance. The central idea is that thoughtful planning can include both security and meaningful enjoyment.",
+    "tags": [
+      "retirement",
+      "retirement lifestyle",
+      "healthy aging",
+      "balancing caution and enjoyment in retirement spending",
+      "life after 60",
+      "senior wellbeing"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "You are on holiday, looking at the menu, and hesitate over a modest treat even though you planned carefully for this trip.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "After years of saving, spending can feel uncomfortable precisely because restraint became a habit that once protected your future.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Retirement changes the purpose of money: savings may now support everyday needs as well as experiences you value.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "That shift can create tension between wanting to enjoy life and worrying that every purchase reduces future security.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "The answer is not to spend freely or to ignore legitimate financial limits.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking at a travel photograph",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "It is to distinguish a considered decision from a reflexive feeling of guilt that appears whenever money leaves your account.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking through a local garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Some people continue living by the rules they used while preparing for retirement, even when circumstances and priorities have changed.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "discussing plans with a partner at a table",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Others feel pressure to make every remaining year count, which can turn enjoyment into another source of anxiety.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "A useful starting point is to understand the spending plan you already have, including regular costs, reserves, and known commitments.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If the plan is unclear, a qualified financial professional can help review it in light of your own circumstances.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "This video is about the emotional side of spending, not a recommendation about how much any person should withdraw or invest.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Once you understand the boundaries of your plan, it may be easier to identify a realistic amount for discretionary enjoyment.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "That amount might support a hobby, meals with friends, a short trip, or a small comfort that makes ordinary life better.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking at a travel photograph",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Giving enjoyment a place in the plan can make it feel intentional rather than like a failure of discipline.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking through a local garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Consider the difference between a purchase that reflects your values and one made mainly from pressure or comparison.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "discussing plans with a partner at a table",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "A neighbour's travel schedule is not a measure of whether your retirement is being lived correctly.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Nor does a quiet, inexpensive week mean you are wasting the opportunities you worked hard to create.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If this conversation is useful, consider liking the video and subscribing for more balanced retirement guidance.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Try pausing before a purchase and asking three simple questions: does it fit the plan, does it matter to me, and can I afford it?",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "If the answer is unclear, wait and gather information rather than deciding through either fear or impulse.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Shared experiences can be meaningful without being expensive: a picnic, a local concert, or a visit to a nearby garden.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking at a travel photograph",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Some costs are worth paying for convenience, accessibility, or time with people you care about.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking through a local garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Other purchases may bring only a brief lift, especially when they are driven by boredom or social pressure.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "discussing plans with a partner at a table",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Noticing the difference helps you spend in line with what you value rather than following a fixed rule about frugality.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Talk with a partner about what each of you wants money to make possible, because comfort and enjoyment may mean different things.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Keep important financial decisions separate from emotional moments, and avoid making large commitments simply to prove that you are enjoying retirement.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Your plan may need review as circumstances change; that is a reason to seek updated information, not to feel ashamed.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Remember that money is a resource, not a scorecard for how well you have lived.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "Being careful can remain a strength while leaving room for pleasure, generosity, and memorable experiences.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking at a travel photograph",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "The aim is not to use every available dollar, but to avoid letting old habits automatically veto every reasonable joy.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking through a local garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Choose one modest experience that fits your circumstances and plan it without apologising for wanting it.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "discussing plans with a partner at a table",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Then return to your ordinary routines, knowing that thoughtful enjoyment and responsible planning can exist together.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Retirement spending is personal, and the right balance depends on resources, needs, health, family, and priorities.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Leave a comment about what makes spending feel difficult or meaningful in this stage of life.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Next time, we will explore how to keep learning and mentally engaged through ordinary activities after retirement.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_person",
+      "action": "photorealistic older adult positioned on the right side of a horizontal 16:9 frame, thoughtful expression, uncluttered negative space on the left for large text",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Why Spending Your Retirement Savings Can Feel Wrong",
+    "narration": "You saved for years, but now even a small treat can bring a wave of guilt. That feeling may come from habits that helped you prepare for retirement. Being careful still matters, but caution does not have to reject every enjoyable experience. Start by understanding your own spending plan and the boundaries it sets. Then ask whether a purchase fits the plan and genuinely matters to you. Enjoyment can be modest: a shared meal, a local event, or time with friends. Thoughtful spending is not the same as careless spending. A steady, realistic approach is more useful than expecting everything to change overnight. For the full discussion, watch the long video on this channel and follow for more retirement guidance.",
+    "description": "Why can spending feel uncomfortable after years of saving? This short looks at the emotional side of retirement spending and the value of making considered choices. The full discussion is available in the long video on this channel.",
+    "tags": [
+      "retirement",
+      "life after 60",
+      "retirement advice",
+      "shorts",
+      "senior wellbeing"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "You saved for years, but now even a small treat can bring a wave of guilt.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "That feeling may come from habits that helped you prepare for retirement.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking at a travel photograph",
+          "expression": "thoughtful",
+          "background": "room",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Being careful still matters, but caution does not have to reject every enjoyable experience.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "walking through a local garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant"
+          ]
+        }
+      },
+      {
+        "narration": "Start by understanding your own spending plan and the boundaries it sets.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_person",
+          "action": "discussing plans with a partner at a table",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "Then ask whether a purchase fits the plan and genuinely matters to you.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_person",
+          "action": "sitting peacefully beside a window",
+          "expression": "relieved",
+          "background": "home",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Enjoyment can be modest: a shared meal, a local event, or time with friends.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_person",
+          "action": "looking thoughtfully at a cafe menu",
+          "expression": "worried",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Thoughtful spending is not the same as careless spending.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_person",
+          "action": "reviewing a household budget in a journal",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "A steady, realistic approach is more useful than expecting everything to change overnight.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_person",
+          "action": "placing a small amount of cash beside a notebook",
+          "expression": "neutral",
+          "background": "home",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "For the full discussion, watch the long video on this channel and follow for more retirement guidance.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_person",
+          "action": "sharing a meal with one friend",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "tea"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_person",
+      "action": "vertical 9:16 photorealistic close-up portrait with one relevant everyday object and a clear emotional expression",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  }
+}
