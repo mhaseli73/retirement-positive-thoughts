@@ -86,15 +86,13 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
 def generate_image(prompt: str) -> bytes:
     """POST to Cloudflare and return raw image bytes.
 
-    Cloudflare's flux-1-schnell does NOT accept width/height — only prompt and
-    steps (max 8). Sending width/height causes HTTP 400. The model returns a
-    default-size image (usually 1024x1024) which we resize locally.
+    Handles 429 Rate Limiting and specific Error 4006 (Daily Quota Exhausted).
     """
-    # Note: steps is optional (max 8). 4 is the documented default.
     payload = {"prompt": prompt, "steps": 4}
     headers = {"Authorization": f"Bearer {CF_API_TOKEN}"}
 
-    for attempt in range(1, 5):
+    max_attempts = 5
+    for attempt in range(1, max_attempts + 1):
         try:
             r = requests.post(ENDPOINT, headers=headers, json=payload, timeout=90)
 
@@ -107,22 +105,35 @@ def generate_image(prompt: str) -> bytes:
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
                 
-                time.sleep(2)  # <--- ADDED: Prevents Cloudflare rate-limiting/blocking
+                time.sleep(2)  # Prevents rapid-fire Cloudflare blocks
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
-                wait = 15 * attempt
-                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/4...")
+                # Check if this is the "Daily Quota Exhausted" error (Code 4006)
+                try:
+                    error_code = r.json().get("errors", [{}])[0].get("code")
+                    if error_code == 4006:
+                        raise RuntimeError(
+                            "Cloudflare Daily Quota Exhausted (Error 4006). "
+                            "Wait for the quota to reset at 00:00 UTC (03:30 Iran time)."
+                        )
+                except (ValueError, IndexError, KeyError):
+                    pass  # Not the specific 4006 error, treat as normal rate limit
+
+                # Standard rate limit backoff
+                wait = 30 * attempt  # Wait 30s, 60s, 90s, 120s, 150s
+                print(f"  Rate limited (429). Waiting {wait}s before retry {attempt}/{max_attempts}...")
                 time.sleep(wait)
                 continue
 
             raise RuntimeError(f"HTTP {r.status_code}: {r.text[:300]}")
 
         except (requests.RequestException, RuntimeError) as error:
-            print(f"  Attempt {attempt}/4 failed: {error}")
-            if attempt == 4:
-                raise
-            time.sleep(5 * attempt)
+            print(f"  Attempt {attempt}/{max_attempts} failed: {error}")
+            if attempt == max_attempts:
+                # CRITICAL: This prevents the script from returning None and crashing PIL
+                raise RuntimeError(f"Failed to generate image after {max_attempts} attempts.")
+            time.sleep(10 * attempt)
 
 
 def save_jpeg(raw: bytes, path: Path, target_size: tuple[int, int]) -> None:
