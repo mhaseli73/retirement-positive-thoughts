@@ -106,6 +106,8 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
+                
+                time.sleep(2)  # <--- ADDED: Prevents Cloudflare rate-limiting/blocking
                 return base64.b64decode(b64)
 
             if r.status_code == 429:
