@@ -3,7 +3,7 @@ name: Retirement Video Pipeline
 on:
   workflow_dispatch:
   schedule:
-    - cron: "17 20 * * *" # 20:17 UTC every day
+    - cron: "17 5 * * *" # 05:17 UTC every day
 
 permissions:
   contents: write
