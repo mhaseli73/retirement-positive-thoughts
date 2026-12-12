@@ -26,10 +26,11 @@ ENDPOINT = (
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
 # Retirement Channel Style: Serious, realistic, dignified.
+# UPDATED: Forces medium/wide shots to show the environment instead of tight close-ups.
 STYLE_PREFIX = (
-    "Cinematic documentary photography, ultra-realistic portrait, "
-    "highly detailed facial features, weathered skin, wise and serious expression, "
-    "natural dramatic lighting, shallow depth of field, 85mm lens, "
+    "Cinematic documentary photography, ultra-realistic, "
+    "medium shot, wide environmental shot, showing the background and surroundings, "
+    "natural dramatic lighting, 35mm lens, "
     "dignified, emotional, raw and authentic, "
 )
 STYLE_SUFFIX = (
@@ -72,8 +73,15 @@ def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
             parts.append(f"Showing {', '.join(objects)}. ")
     else:
         subject = action or "standing"
-        # Force the AI to generate an older person
-        parts.append(f"A photorealistic elderly person {subject}. ")
+        
+        # UPDATED: Handle specific genders based on the JSON
+        if character == "senior_man":
+            parts.append(f"A photorealistic elderly man {subject}. ")
+        elif character == "senior_woman":
+            parts.append(f"A photorealistic elderly woman {subject}. ")
+        else:
+            parts.append(f"A photorealistic elderly person {subject}. ")
+            
         parts.append(f"The person has a {expression} expression. ")
         if objects:
             parts.append(f"Including {', '.join(objects)}. ")
