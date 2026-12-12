@@ -2,15 +2,10 @@
 
 Design (what the best educational channels do):
 - ONE big, simple picture with an expressive character on the right and a calm area on the left
-  (made by the image step, see styles.build_thumb_prompt). The text is drawn here with Pillow, never by the image AI,
-  because image AI writes letters badly.
-- 2 to 4 punchy words (from titles.py, they do NOT repeat the title), very large, in a bold rounded font,
-  white with ONE highlighted word in yellow, thick black outline and a soft shadow.
-- Colour grading (more colour and contrast, sharper), a soft vignette and a dark gradient behind the text so the words
-  are readable on a phone, even when the picture is bright.
-- The text stays on the left. The bottom-right corner stays free because YouTube puts the video length there.
+- 2 to 4 punchy words, very large, in a bold rounded font, white with ONE highlighted word in yellow.
+- Colour grading (more colour and contrast, sharper), a soft vignette and a dark gradient behind the text.
+- The text stays on the left. The bottom-right corner stays free.
 - JPEG under 2 MB (YouTube limit).
-Set THUMB_BRAND="My Channel" to add a small channel tag in the bottom-left corner.
 """
 import os
 import re
@@ -89,47 +84,55 @@ def layout(draw, words, max_w, max_h, start, vertical):
 
 
 def draw_headline(img, text, highlight, vertical):
-    W, H = img.size
-    words = text.upper().split()
-    probe = ImageDraw.Draw(img)
-    max_w = int(W * (0.86 if vertical else 0.56))
-    max_h = int(H * (0.42 if vertical else 0.78))
-    font, lines, line_h, stroke, space = layout(probe, words, max_w, max_h, 230 if not vertical else 200, vertical)
+    try:
+        W, H = img.size
+        words = text.upper().split()
+        if not words:
+            print("WARNING: Thumbnail text is empty. Skipping text draw.")
+            return img
+            
+        probe = ImageDraw.Draw(img)
+        max_w = int(W * (0.86 if vertical else 0.56))
+        max_h = int(H * (0.42 if vertical else 0.78))
+        font, lines, line_h, stroke, space = layout(probe, words, max_w, max_h, 230 if not vertical else 200, vertical)
 
-    block_h = line_h * len(lines)
-    left = int(W * 0.05)
-    top = int(H * (0.12 if vertical else 0.5) - (0 if vertical else block_h / 2))
-    hl = _clean(highlight or "")
+        block_h = line_h * len(lines)
+        left = int(W * 0.05)
+        top = int(H * (0.12 if vertical else 0.5) - (0 if vertical else block_h / 2))
+        hl = _clean(highlight or "")
 
-    shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    sdraw = ImageDraw.Draw(shadow)
-    main = Image.new("RGBA", img.size, (0, 0, 0, 0))
-    mdraw = ImageDraw.Draw(main)
+        shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        sdraw = ImageDraw.Draw(shadow)
+        main = Image.new("RGBA", img.size, (0, 0, 0, 0))
+        mdraw = ImageDraw.Draw(main)
 
-    last_bottom = top
-    for row, line in enumerate(lines):
-        widths = [mdraw.textlength(w, font=font) for w in line]
-        line_w = sum(widths) + space * (len(line) - 1)
-        x = (W - line_w) / 2 if vertical else left
-        y = top + row * line_h
-        for word, w in zip(line, widths):
-            color = YELLOW if hl and _clean(word) == hl else WHITE
-            sdraw.text((x + stroke * 0.5, y + stroke * 0.9), word, font=font, fill=(0, 0, 0, 200),
-                       stroke_width=stroke, stroke_fill=(0, 0, 0, 200))
-            mdraw.text((x, y), word, font=font, fill=color + (255,), stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
-            x += w + space
-        last_bottom = y + line_h
+        last_bottom = top
+        for row, line in enumerate(lines):
+            widths = [mdraw.textlength(w, font=font) for w in line]
+            line_w = sum(widths) + space * (len(line) - 1)
+            x = (W - line_w) / 2 if vertical else left
+            y = top + row * line_h
+            for word, w in zip(line, widths):
+                color = YELLOW if hl and _clean(word) == hl else WHITE
+                sdraw.text((x + stroke * 0.5, y + stroke * 0.9), word, font=font, fill=(0, 0, 0, 200),
+                           stroke_width=stroke, stroke_fill=(0, 0, 0, 200))
+                mdraw.text((x, y), word, font=font, fill=color + (255,), stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
+                x += w + space
+            last_bottom = y + line_h
 
-    shadow = shadow.filter(ImageFilter.GaussianBlur(max(4, stroke)))
-    img = Image.alpha_composite(img, shadow)
-    img = Image.alpha_composite(img, main)
+        shadow = shadow.filter(ImageFilter.GaussianBlur(max(4, stroke)))
+        img = Image.alpha_composite(img, shadow)
+        img = Image.alpha_composite(img, main)
 
-    # accent bar under the words
-    bar_w = int(min(max_w * 0.5, W * 0.3))
-    bar_x = (W - bar_w) // 2 if vertical else left
-    bar_y = int(last_bottom + stroke * 0.8)
-    ImageDraw.Draw(img).rounded_rectangle([bar_x, bar_y, bar_x + bar_w, bar_y + max(10, int(H * 0.016))],
-                                          radius=8, fill=YELLOW + (255,))
+        # accent bar under the words
+        bar_w = int(min(max_w * 0.5, W * 0.3))
+        bar_x = (W - bar_w) // 2 if vertical else left
+        bar_y = int(last_bottom + stroke * 0.8)
+        ImageDraw.Draw(img).rounded_rectangle([bar_x, bar_y, bar_x + bar_w, bar_y + max(10, int(H * 0.016))],
+                                              radius=8, fill=YELLOW + (255,))
+    except Exception as e:
+        print(f"  ⚠️ ERROR DRAWING TEXT: {e}")
+        
     return img
 
 
@@ -139,9 +142,8 @@ def generate_thumbnail(text, highlight, art_path, output_path, is_vertical=False
 
     try:
         img = Image.open(art_path).convert("RGB")
-        # The character is on the right in the artwork, so keep the right side when cropping.
         img = ImageOps.fit(img, size, _LANCZOS, centering=(0.65, 0.5))
-    except Exception as error:  # noqa: BLE001
+    except Exception as error:
         print(f"Error opening image: {error}")
         img = Image.new("RGB", size, (30, 60, 120))
 
@@ -188,7 +190,7 @@ def main():
         highlight = script.get("thumb_highlight") or max(text.split(), key=len)
 
         art = output_dir / "images" / f"{video_type}_thumb_art.jpg"
-        if not art.exists():   # no special artwork: use the first picture of the video
+        if not art.exists():
             art = next((Path(p) for p in image_paths if Path(p).name.startswith(f"{video_type}_")), None)
         if art:
             generate_thumbnail(text, highlight, art, output_dir / f"{video_type}_thumbnail.jpg", vertical)
