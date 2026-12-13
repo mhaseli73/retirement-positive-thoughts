@@ -1,12 +1,4 @@
-"""Professional YouTube thumbnails.
-
-Design (what the best educational channels do):
-- ONE big, simple picture with an expressive character on the right and a calm area on the left
-- 2 to 4 punchy words, very large, in a bold rounded font, white with ONE highlighted word in yellow.
-- Colour grading (more colour and contrast, sharper), a soft vignette and a dark gradient behind the text.
-- The text stays on the left. The bottom-right corner stays free.
-- JPEG under 2 MB (YouTube limit).
-"""
+"""Professional YouTube thumbnails."""
 import os
 import re
 from pathlib import Path
@@ -25,7 +17,6 @@ _LANCZOS = getattr(getattr(Image, "Resampling", Image), "LANCZOS")
 
 
 def grade(img):
-    """Make the picture pop: more colour, a little more contrast, sharper."""
     img = ImageEnhance.Color(img).enhance(1.25)
     img = ImageEnhance.Contrast(img).enhance(1.12)
     img = ImageEnhance.Brightness(img).enhance(1.04)
@@ -43,7 +34,6 @@ def vignette(size, strength=0.42):
 
 
 def text_gradient(size, vertical, reach=0.66, max_alpha=225):
-    """Dark gradient behind the text: from the left edge (or the top edge for tall pictures)."""
     w, h = size
     axis = np.linspace(0, 1, h if vertical else w)
     alpha = (np.clip(1 - axis / reach, 0, 1) ** 1.25) * max_alpha
@@ -58,29 +48,43 @@ def _clean(word):
 
 
 def layout(draw, words, max_w, max_h, start, vertical):
-    """Biggest font size where the words fit in at most 3 lines."""
-    size = start
-    while size >= 56:
+    """Find the largest font that fits within three lines reliably."""
+    space = 0
+    for size in range(start, 35, -4):
         font = find_display_font(size)
-        stroke = max(6, int(size * 0.075))
+        stroke = max(3, int(size * 0.065))
         space = draw.textlength(" ", font=font)
-        lines, current, width = [], [], 0
+        
+        lines = []
+        current = []
+        current_width = 0
+        
         for word in words:
-            w = draw.textlength(word, font=font)
-            if current and width + space + w > max_w:
+            word_width = draw.textlength(word, font=font)
+            needed = word_width + (space if current else 0)
+            
+            if current and current_width + needed > max_w:
                 lines.append(current)
-                current, width = [], 0
-            width += (space if current else 0) + w
-            current.append(word)
+                current = [word]
+                current_width = word_width
+            else:
+                current.append(word)
+                current_width += needed
+                
         if current:
             lines.append(current)
-        widest = max(sum(draw.textlength(x, font=font) for x in line) + space * (len(line) - 1) for line in lines)
-        line_h = int(size * 1.02)
-        if len(lines) <= 3 and widest <= max_w and line_h * len(lines) <= max_h:
-            return font, lines, line_h, stroke, space
-        size -= 6
-    font = find_display_font(56)
-    return font, [words], 58, 6, draw.textlength(" ", font=font)
+            
+        line_h = int(size * 1.15)
+        
+        # Check if this size fits
+        if len(lines) <= 3:
+            widest = max(sum(draw.textlength(w, font=font) for w in line) + space * (len(line) - 1) for line in lines)
+            if widest <= max_w and line_h * len(lines) <= max_h:
+                return font, lines, line_h, stroke, space
+
+    # Absolute fallback if nothing fits (e.g., a single massive word)
+    font = find_display_font(36)
+    return font, [words], 41, 3, draw.textlength(" ", font=font)
 
 
 def draw_headline(img, text, highlight, vertical):
@@ -88,7 +92,7 @@ def draw_headline(img, text, highlight, vertical):
         W, H = img.size
         words = text.upper().split()
         if not words:
-            print("WARNING: Thumbnail text is empty. Skipping text draw.")
+            print("  ⚠️ WARNING: Thumbnail text is empty. Skipping text draw.")
             return img
             
         probe = ImageDraw.Draw(img)
@@ -98,7 +102,16 @@ def draw_headline(img, text, highlight, vertical):
 
         block_h = line_h * len(lines)
         left = int(W * 0.05)
-        top = int(H * (0.12 if vertical else 0.5) - (0 if vertical else block_h / 2))
+        
+        # FIXED: Properly center the text block vertically for horizontal images
+        if vertical:
+            top = int(H * 0.12)
+        else:
+            top = int((H - block_h) / 2)
+            
+        # Ensure text never goes off the top or bottom edge
+        top = max(int(H * 0.05), min(top, int(H * 0.95 - block_h)))
+            
         hl = _clean(highlight or "")
 
         shadow = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -124,12 +137,23 @@ def draw_headline(img, text, highlight, vertical):
         img = Image.alpha_composite(img, shadow)
         img = Image.alpha_composite(img, main)
 
-        # accent bar under the words
         bar_w = int(min(max_w * 0.5, W * 0.3))
         bar_x = (W - bar_w) // 2 if vertical else left
         bar_y = int(last_bottom + stroke * 0.8)
+        
+        # Ensure the yellow accent bar doesn't go off-screen
+        bar_y = min(bar_y, H - int(H * 0.05))
+        
         ImageDraw.Draw(img).rounded_rectangle([bar_x, bar_y, bar_x + bar_w, bar_y + max(10, int(H * 0.016))],
                                               radius=8, fill=YELLOW + (255,))
+        
+        # Debugging outputs requested
+        print("  --- THUMBNAIL DEBUG ---")
+        print(f"  Thumbnail text: {repr(text)}")
+        print(f"  Highlighted word: {repr(highlight)}")
+        print(f"  Image dimensions: {img.size}")
+        print("  Font rendering completed.")
+        
     except Exception as e:
         print(f"  ⚠️ ERROR DRAWING TEXT: {e}")
         
@@ -144,7 +168,7 @@ def generate_thumbnail(text, highlight, art_path, output_path, is_vertical=False
         img = Image.open(art_path).convert("RGB")
         img = ImageOps.fit(img, size, _LANCZOS, centering=(0.65, 0.5))
     except Exception as error:
-        print(f"Error opening image: {error}")
+        print(f"  ⚠️ Error opening base image: {error}")
         img = Image.new("RGB", size, (30, 60, 120))
 
     img = grade(img).convert("RGBA")
@@ -166,7 +190,7 @@ def generate_thumbnail(text, highlight, art_path, output_path, is_vertical=False
         img.save(output_path, "JPEG", quality=quality, optimize=True)
         if output_path.stat().st_size <= MAX_BYTES:
             break
-    print(f"Saved: {output_path} ({output_path.stat().st_size // 1024} KB)")
+    print(f"  Saved: {output_path.name} ({output_path.stat().st_size // 1024} KB)")
 
 
 def _script(output_dir, video_type):
@@ -186,14 +210,19 @@ def main():
 
     for video_type, vertical in (("long", False), ("short", True)):
         script = _script(output_dir, video_type)
-        text = script.get("thumb_text") or headline(topic, max_chars=30)
+        
+        text = script.get("thumb_text") or headline(topic, max_chars=30) or "RETIREMENT"
         highlight = script.get("thumb_highlight") or max(text.split(), key=len)
-
+        
         art = output_dir / "images" / f"{video_type}_thumb_art.jpg"
         if not art.exists():
+            print(f"  ⚠️ {video_type}_thumb_art.jpg not found. Searching for fallback...")
             art = next((Path(p) for p in image_paths if Path(p).name.startswith(f"{video_type}_")), None)
-        if art:
+            
+        if art and art.exists():
             generate_thumbnail(text, highlight, art, output_dir / f"{video_type}_thumbnail.jpg", vertical)
+        else:
+            print(f"  ⚠️ Could not find ANY base image for {video_type} thumbnail.")
 
 
 if __name__ == "__main__":
