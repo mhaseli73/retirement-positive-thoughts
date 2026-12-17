@@ -1,0 +1,580 @@
+{
+  "id": "finance_001",
+  "enabled": true,
+  "title": "When Retirement Changes Your Marriage: How to Share a Home Without Losing Yourself",
+  "theme": "Retirement Living",
+  "topic_angle": "Renegotiating daily routines, personal space, and expectations when two partners suddenly spend far more time together.",
+  "style": "problem_solution",
+  "thumb_text": "TOGETHER ALL DAY",
+  "thumb_highlight": "TOGETHER",
+  "long": {
+    "title": "When Retirement Changes Your Marriage: How to Share a Home Without Losing Yourself",
+    "narration": "On a Monday morning, one partner is ready to talk over breakfast, while the other quietly reaches for a book. Before retirement, this small difference barely mattered. Now it can become the first disagreement of the day. When work ends, a couple may suddenly share hours that used to belong to separate routines. One person wants to go out. The other prefers home. One begins reorganizing cupboards, while the other feels watched. Neither person has necessarily changed. The structure around them has changed. For decades, employment may have provided natural distance. There were colleagues, commutes, private decisions, and predictable periods apart. Retirement removes much of that structure at once. The home becomes workplace, meeting place, resting place, and sometimes the only shared environment. Even a strong relationship needs time to adjust. A common mistake is to interpret every difference as a relationship problem. A partner who wants a quiet morning may not be rejecting affection. Someone who plans several activities may not be trying to control the household. Often, each person is trying to protect a familiar way of feeling comfortable. The first useful step is to notice which moments repeatedly create tension. Is it the morning routine? Meals? Household tasks? Unplanned visits? Television choices? Naming the situation more precisely makes it easier to discuss without turning it into a judgment about character. Try describing the moment rather than accusing the person. Instead of saying, “You never give me space,” someone might say, “I enjoy our mornings, and I also need half an hour to read quietly before we make plans.” Specific requests are easier to understand than broad complaints. It can also help to design a week with both shared and separate activities. Perhaps Tuesday morning is for a walk together, while Thursday afternoon belongs to individual interests. Separate plans do not weaken a partnership. They can give each person something new to bring back into the conversation. Household responsibilities deserve the same attention. Tasks that were divided around working hours may no longer feel fair. One partner may assume that more time at home means more domestic work. The other may feel that retirement should not become an unpaid full-time job. Discussing expectations openly is more useful than silently keeping score. A practical conversation can begin with three questions: What do I enjoy doing together? What do I prefer doing alone? And what part of our daily routine would I like us to change? Each person should answer, then listen without immediately correcting the other. If this is helping you think about retirement as a shared transition rather than a personal failure, consider liking this video and subscribing for more thoughtful guidance on the next chapter of life. Couples may also need to accept that their preferred rhythms will not always match. One person may enjoy early outings, while the other feels more energetic later. A workable arrangement does not require identical preferences. It requires enough flexibility for both people to feel respected. Small rituals can create connection without demanding constant togetherness. A cup of tea after lunch, a regular evening walk, or one planned meal each week can become reliable points of contact. The value lies in choosing them together, not in filling every hour. There may be deeper issues that retirement brings into view: unresolved disappointments, different expectations about money, or unequal responsibility for family relationships. A new schedule will not solve every long-standing difficulty. But calmer routines can make difficult conversations less likely to begin in the middle of an argument. If conversations repeatedly become hurtful or impossible, outside support from a qualified relationship professional may help. Seeking support does not mean a partnership has failed. It can provide a more constructive setting for issues that are difficult to discuss alone. The aim is not to spend retirement attached at the shoulder. Nor is it to live like two strangers under one roof. A healthy shared life can include companionship, privacy, curiosity, and room for change. Imagine the same Monday morning again. One partner reads quietly. The other takes a walk. Later, they meet for lunch and have something different to tell each other. Nothing dramatic has happened. Yet the day feels less crowded because both people have been allowed to be themselves. Retirement changes the amount of time a couple shares. Leave a comment describing one routine that helped your relationship adjust. And stay with the channel: next time, we will explore “The Quiet Power of Being Needed: Finding a Meaningful Role After Retirement.”",
+    "description": "Retirement can change the rhythm of a relationship almost overnight. Two people who once had separate workdays may suddenly share the same rooms, routines, decisions, and stretches of unplanned time. Even a loving partnership can feel crowded when familiar boundaries disappear.\n\nThis documentary explores why the transition can create friction, why ordinary disagreements may carry a deeper message, and how couples can make room for both shared experiences and individual interests. It offers practical conversation starters and gentle ways to redesign the week without treating either partner as the problem. Retirement is not a test of whether two people can be together every minute. It is an opportunity to decide what togetherness should look like in this chapter. The central idea is simple: a good retirement relationship needs both connection and breathing room. Partners can agree on shared rituals while keeping independent interests, and they can revisit arrangements as circumstances change. These ideas are intended as general reflection, not a formula for every couple. The most useful starting point is an honest conversation about what each person needs from an ordinary week.",
+    "tags": [
+      "retirement marriage",
+      "couples after 60",
+      "retirement transition",
+      "relationship routines",
+      "senior relationships",
+      "personal space"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "On a Monday morning, one partner is ready to talk over breakfast, while the other quietly reaches for a book. Before retirement, this small difference barely mattered.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_woman",
+          "action": "sitting at a kitchen table reviewing a weekly calendar",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "calendar",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Now it can become the first disagreement of the day. When work ends, a couple may suddenly share hours that used to belong to separate routines.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "walking along a quiet garden path",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "One person wants to go out. The other prefers home. One begins reorganizing cupboards, while the other feels watched. Neither person has necessarily changed.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_woman",
+          "action": "reading in an armchair beside a window",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "book",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "The structure around them has changed. For decades, employment may have provided natural distance. There were colleagues, commutes, private decisions, and predictable periods apart.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_man",
+          "action": "speaking with a neighbor outside a local cafe",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Retirement removes much of that structure at once. The home becomes workplace, meeting place, resting place, and sometimes the only shared environment.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_woman",
+          "action": "looking through a small photo album at a table",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Even a strong relationship needs time to adjust. A common mistake is to interpret every difference as a relationship problem.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "writing in a journal in a sunlit room",
+          "expression": "focused",
+          "background": "room",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "A partner who wants a quiet morning may not be rejecting affection. Someone who plans several activities may not be trying to control the household.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_woman",
+          "action": "standing on a porch in late afternoon light",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Often, each person is trying to protect a familiar way of feeling comfortable. The first useful step is to notice which moments repeatedly create tension.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "watering plants in a modest home garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant",
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "Is it the morning routine? Meals? Household tasks? Unplanned visits? Television choices? Naming the situation more precisely makes it easier to discuss without turning it into a judgment about character.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_woman",
+          "action": "sitting at a kitchen table reviewing a weekly calendar",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "calendar",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Try describing the moment rather than accusing the person. Instead of saying, “You never give me space,” someone might say, “I enjoy our",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "walking along a quiet garden path",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "mornings, and I also need half an hour to read quietly before we make plans.” Specific requests are easier to understand than broad complaints.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_woman",
+          "action": "reading in an armchair beside a window",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "book",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "It can also help to design a week with both shared and separate activities. Perhaps Tuesday morning is for a walk together, while Thursday afternoon belongs to individual interests.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_man",
+          "action": "speaking with a neighbor outside a local cafe",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Separate plans do not weaken a partnership. They can give each person something new to bring back into the conversation. Household responsibilities deserve the same attention.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_woman",
+          "action": "looking through a small photo album at a table",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Tasks that were divided around working hours may no longer feel fair. One partner may assume that more time at home means more domestic work.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "writing in a journal in a sunlit room",
+          "expression": "focused",
+          "background": "room",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "The other may feel that retirement should not become an unpaid full-time job. Discussing expectations openly is more useful than silently keeping score.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_woman",
+          "action": "standing on a porch in late afternoon light",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "A practical conversation can begin with three questions: What do I enjoy doing together? What do I prefer doing alone?",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "watering plants in a modest home garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant",
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "And what part of our daily routine would I like us to change? Each person should answer, then listen without immediately correcting the other.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_woman",
+          "action": "sitting at a kitchen table reviewing a weekly calendar",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "calendar",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If this is helping you think about retirement as a shared transition rather than a personal",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "walking along a quiet garden path",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "failure, consider liking this video and subscribing for more thoughtful guidance on the next chapter of life.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_woman",
+          "action": "reading in an armchair beside a window",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "book",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Couples may also need to accept that their preferred rhythms will not always match. One person may enjoy early outings, while the other feels more energetic later.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_man",
+          "action": "speaking with a neighbor outside a local cafe",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "A workable arrangement does not require identical preferences. It requires enough flexibility for both people to feel respected. Small rituals can create connection without demanding constant togetherness.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_woman",
+          "action": "looking through a small photo album at a table",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "A cup of tea after lunch, a regular evening walk, or one planned meal each week can become reliable points of contact.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "writing in a journal in a sunlit room",
+          "expression": "focused",
+          "background": "room",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "The value lies in choosing them together, not in filling every hour. There may be deeper issues",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_woman",
+          "action": "standing on a porch in late afternoon light",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "that retirement brings into view: unresolved disappointments, different expectations about money, or unequal responsibility for family relationships.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "watering plants in a modest home garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant",
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "A new schedule will not solve every long-standing difficulty. But calmer routines can make difficult conversations less likely to begin in the middle of an argument.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_woman",
+          "action": "sitting at a kitchen table reviewing a weekly calendar",
+          "expression": "thoughtful",
+          "background": "kitchen",
+          "objects": [
+            "calendar",
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "If conversations repeatedly become hurtful or impossible, outside support from a qualified relationship professional may help. Seeking support does not mean a partnership has failed.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "walking along a quiet garden path",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "It can provide a more constructive setting for issues that are difficult to discuss alone. The aim is not to spend retirement attached at the shoulder.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_woman",
+          "action": "reading in an armchair beside a window",
+          "expression": "neutral",
+          "background": "room",
+          "objects": [
+            "book",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Nor is it to live like two strangers under one roof. A healthy shared life can include companionship, privacy, curiosity, and room for change.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_man",
+          "action": "speaking with a neighbor outside a local cafe",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "Imagine the same Monday morning again. One partner reads quietly. The other takes a walk.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_woman",
+          "action": "looking through a small photo album at a table",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "photo_album"
+          ]
+        }
+      },
+      {
+        "narration": "Later, they meet for lunch and have something different to tell each other. Nothing dramatic has happened.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "writing in a journal in a sunlit room",
+          "expression": "focused",
+          "background": "room",
+          "objects": [
+            "journal",
+            "reading_glasses"
+          ]
+        }
+      },
+      {
+        "narration": "Yet the day feels less crowded because both people have been allowed to be themselves. Retirement changes the amount of time a couple shares.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_woman",
+          "action": "standing on a porch in late afternoon light",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Leave a comment describing one routine that helped your relationship adjust. And stay with the channel: next time, we will explore “The Quiet Power of Being Needed: Finding a Meaningful Role After Retirement.”",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_man",
+          "action": "watering plants in a modest home garden",
+          "expression": "peaceful",
+          "background": "garden",
+          "objects": [
+            "plant",
+            "garden_tools"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_woman",
+      "action": "close up portrait looking thoughtful with soft dramatic window light, face positioned on the right side of a horizontal frame and uncluttered space on the left for text",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "Retirement Together: Why Space Can Bring You Closer",
+    "narration": "After retirement, a couple may discover that they agree on almost everything except how to spend a Tuesday morning. One wants conversation. The other wants quiet. That difference does not automatically mean something is wrong. Work once provided natural space, separate schedules, and time apart. Retirement changes that arrangement, sometimes faster than a couple can adjust. Try planning one shared activity and protecting one individual activity for each partner. A walk together can create connection; an afternoon spent separately can restore energy. The goal is not to do everything together. It is to choose the moments that matter and respect the moments that do not need to be shared. The full video on this channel explores how couples can redesign retirement routines without losing their independence. Follow for more thoughtful retirement guidance.",
+    "description": "When retirement puts two partners at home together all day, even small differences can feel surprisingly large. This short explains why personal space is not rejection, and how a little structure can make shared time more enjoyable. Watch the full retirement relationship deep-dive on the channel for practical examples and a calmer way to rethink daily routines. It also explains why a couple can value closeness while needing different daily rhythms. The examples include shared rituals, separate interests, and conversations about household expectations. Rather than assuming that more time together must automatically feel better, the video encourages couples to design a pattern that respects both people. It is a practical starting point for discussing retirement as a shared change.",
+    "tags": [
+      "retirement couples",
+      "marriage after 60",
+      "retirement life",
+      "senior relationships",
+      "shorts"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "After retirement, a couple may discover that they agree on almost everything except how to spend a Tuesday morning. One wants conversation.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "senior_woman",
+          "action": "looking out a window from a comfortable armchair",
+          "expression": "thoughtful",
+          "background": "home",
+          "objects": [
+            "window",
+            "tea"
+          ]
+        }
+      },
+      {
+        "narration": "The other wants quiet. That difference does not automatically mean something is wrong. Work once provided natural space, separate schedules, and time apart.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "walking in a neighborhood park",
+          "expression": "peaceful",
+          "background": "park",
+          "objects": []
+        }
+      },
+      {
+        "narration": "Retirement changes that arrangement, sometimes faster than a couple can adjust. Try",
+        "camera": "pan_left",
+        "visual": {
+          "character": "senior_woman",
+          "action": "reading a book at a kitchen table",
+          "expression": "neutral",
+          "background": "kitchen",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "planning one shared activity and protecting one individual activity for each partner.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "senior_man",
+          "action": "speaking with a friend in a cafe",
+          "expression": "hopeful",
+          "background": "cafe",
+          "objects": [
+            "coffee"
+          ]
+        }
+      },
+      {
+        "narration": "A walk together can create connection; an afternoon spent separately can restore energy. The goal is not to do everything together.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "senior_woman",
+          "action": "tending a small garden",
+          "expression": "thoughtful",
+          "background": "garden",
+          "objects": [
+            "garden_tools"
+          ]
+        }
+      },
+      {
+        "narration": "It is to choose the moments that matter and respect the moments that do not need to be shared.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "senior_man",
+          "action": "writing in a journal at home",
+          "expression": "focused",
+          "background": "room",
+          "objects": [
+            "journal"
+          ]
+        }
+      },
+      {
+        "narration": "The full video on this channel explores how couples can redesign retirement routines without losing their independence. Follow for more thoughtful retirement guidance.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "senior_woman",
+          "action": "sitting on a porch with a cup of tea",
+          "expression": "relieved",
+          "background": "porch",
+          "objects": [
+            "tea",
+            "chair"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "senior_man",
+      "action": "medium portrait in a simple relevant home setting, clear readable silhouette and strong contrast for a vertical thumbnail",
+      "expression": "hopeful",
+      "background": "home",
+      "objects": [
+        "book"
+      ]
+    }
+  }
+}
