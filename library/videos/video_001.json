@@ -1,0 +1,590 @@
+{
+  "id": "romance_001",
+  "enabled": true,
+  "title": "The Moment He Stopped Making Plans",
+  "theme": "Romantic Relationships",
+  "topic_angle": "A woman notices her boyfriend has stopped initiating dates; the story explores effort, stress, and how to ask for clarity without assuming rejection.",
+  "style": "story",
+  "thumb_text": "HE STOPPED TRYING",
+  "thumb_highlight": "STOPPED",
+  "characters": [
+    {
+      "character_id": "character_A",
+      "role": "man",
+      "visual_identity": "A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow."
+    },
+    {
+      "character_id": "character_B",
+      "role": "woman",
+      "visual_identity": "A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings."
+    }
+  ],
+  "long": {
+    "title": "The Moment He Stopped Making Plans",
+    "narration": "On Friday evening, Maya stood by the apartment door holding two movie tickets. Daniel came in, glanced at them, and said he had forgotten they had talked about going out. She smiled as if it did not matter, but the tickets felt heavier in her hand than two pieces of paper should. For months, Daniel had been the one suggesting dinner, walks, and small weekend plans. Lately, Maya was the one asking, checking, and waiting. At first, the change seemed ordinary. His work had become demanding, and he often came home tired. She did not want to turn every difficult week into a relationship problem. But the cancellations began to form a pattern. A plan made on Monday became uncertain by Thursday, then disappeared beneath a vague promise to do something soon. When Maya stopped suggesting dates, the calendar stayed empty. Daniel still sent affectionate messages and kissed her goodbye, which made the change harder to understand. She wondered whether he was losing interest, whether she had become too available, or whether something in his life was taking more energy than he admitted. One Saturday, she asked if he wanted to spend the afternoon together. He said maybe, then spent the day fixing a shelf and scrolling through his phone. That evening, Maya told him she missed having something to look forward to with him. Daniel answered that they were together all the time, so he did not see the problem. She explained that sharing a home was not the same as choosing time together. She missed the feeling that he was looking forward to seeing her. Daniel grew quiet. He said he had been overwhelmed at work and had assumed that being home with her counted as quality time. Maya listened, but she also told him that his stress did not erase the effect of repeatedly leaving plans uncertain. They agreed to look at the pattern rather than argue about one forgotten evening. Maya asked for one planned date each week, with honest notice if either needed to change it. Daniel admitted that he had been avoiding plans because he feared promising time he might not have. Avoidance had seemed easier than disappointing her directly. That explanation mattered, but it did not automatically repair the hurt. Maya needed to see whether his words would become dependable actions. Sometimes a relationship feels distant not because affection has vanished, but because everyday effort has become uneven. If this story feels familiar, consider liking the video and subscribing for more relationship stories. Over the next week, Daniel suggested a simple dinner on Wednesday. He chose the place, checked the time, and put it on their shared calendar. Maya noticed the effort, but she resisted treating one good evening as proof that everything had changed. Trust in a pattern takes more than a single gesture. The following week, Daniel had to cancel because a work deadline moved. This time he told her early and suggested another evening instead of leaving her to ask. That small difference felt important. The problem had never been that life sometimes interrupted their plans; it was that Maya had been carrying the uncertainty alone. She also considered her own part. She had often said everything was fine when she felt disappointed, hoping Daniel would notice without being told. That habit protected her from an awkward conversation in the moment, but it gave him little chance to understand what she needed. They began making plans together, rather than assigning one person the job of keeping the relationship active. Some weeks Daniel initiated; other weeks Maya did. The balance was not measured by an exact fifty-fifty split. It was measured by whether both people showed interest and took responsibility for shared time. Daniel still had demanding weeks. Maya still sometimes felt anxious when a plan changed. The difference was that they could talk about it without turning it into a verdict on their love. She learned to ask directly instead of silently testing whether he would remember. He learned that a vague promise could leave someone feeling unimportant. Neither discovery made them perfect. It gave them a clearer way to respond when ordinary pressure began to crowd out their connection. One month later, Daniel surprised Maya with tickets for a small concert. He had checked her schedule first and chosen a night they were both free. She thanked him, then told him that the thought behind the plan mattered more than the concert itself. He said he finally understood what she had been trying to explain. Their calendar did not become full of elaborate dates. It held modest things: a walk, breakfast out, and an evening with phones put away. Maya stopped interpreting every quiet day as evidence that Daniel no longer cared. Daniel stopped assuming that living together meant connection would take care of itself. Their relationship improved because both could name the problem, acknowledge its impact, and make practical changes without pretending stress would disappear. Effort is not a performance or a scorecard. But when one person is always reaching and the other rarely responds, the imbalance deserves an honest conversation. Have you experienced this? Leave a comment about what helped you. Next, watch “When an Ex Comes Back Like Nothing Happened.”",
+    "description": "This romantic relationship story explores a woman notices her boyfriend has stopped initiating dates; the story explores effort, stress, and how to ask for clarity without assuming rejection. It follows two partners through the moments that make the situation difficult, the assumptions that deepen the distance, and the conversation that helps them see what is really happening. Rather than treating one behavior as proof of someone's feelings or intentions, the story considers several possible explanations and focuses on what the partners can communicate, observe, and decide together.\n\nThe central message is practical: emotional connection depends on honesty, respect, and actions that match words over time. There is no single script that works for every couple, and a meaningful outcome does not always mean staying together. The goal is to recognize the pattern more clearly and make a thoughtful next decision.",
+    "tags": [
+      "romantic relationships",
+      "relationship advice",
+      "couples",
+      "emotional connection",
+      "communication",
+      "dating and love"
+    ],
+    "target_seconds": 300,
+    "scenes": [
+      {
+        "narration": "On Friday evening, Maya stood by the apartment door holding two movie tickets. Daniel came in, glanced at them, and said he had forgotten they had talked about going out.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "city street at dusk",
+          "objects": [
+            "coffee cup"
+          ]
+        }
+      },
+      {
+        "narration": "She smiled as if it did not matter, but the tickets felt heavier in her hand than two pieces of paper should.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are standing near a window in a careful conversation. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "confused",
+          "background": "park path in late afternoon",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "For months, Daniel had been the one suggesting dinner, walks, and small weekend plans. Lately, Maya was the one asking, checking, and waiting.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment balcony",
+          "objects": [
+            "car keys"
+          ]
+        }
+      },
+      {
+        "narration": "At first, the change seemed ordinary. His work had become demanding, and he often came home tired. She did not want to turn every difficult week into a relationship problem.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental establishing shot of grocery store, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "expression": "neutral",
+          "background": "grocery store",
+          "objects": []
+        }
+      },
+      {
+        "narration": "But the cancellations began to form a pattern. A plan made on Monday became uncertain by Thursday, then disappeared beneath a vague promise to do something soon.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "tired",
+          "background": "city street at dusk",
+          "objects": [
+            "flowers"
+          ]
+        }
+      },
+      {
+        "narration": "When Maya stopped suggesting dates, the calendar stayed empty. Daniel still sent affectionate messages and kissed her goodbye, which made the change harder to understand.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "She wondered whether he was losing interest, whether she had become too available, or whether something in his life was taking more energy than he admitted.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "relieved",
+          "background": "apartment balcony",
+          "objects": [
+            "umbrella"
+          ]
+        }
+      },
+      {
+        "narration": "One Saturday, she asked if he wanted to spend the afternoon together. He said maybe, then spent the day fixing a shelf and scrolling through his phone.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in grocery store: the man and woman are sharing a quiet moment at a table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "longing",
+          "background": "grocery store",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "That evening, Maya told him she missed having something to look forward to with him. Daniel answered that they were together all the time, so he did not see the problem.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "city street at dusk",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "She explained that sharing a home was not the same as choosing time together. She missed the feeling that he was looking forward to seeing her.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "peaceful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "window"
+          ]
+        }
+      },
+      {
+        "narration": "Daniel grew quiet. He said he had been overwhelmed at work and had assumed that being home with her counted as quality time.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment balcony",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Maya listened, but she also told him that his stress did not erase the effect of repeatedly leaving plans uncertain.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental establishing shot of grocery store, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "expression": "thoughtful",
+          "background": "grocery store",
+          "objects": []
+        }
+      },
+      {
+        "narration": "They agreed to look at the pattern rather than argue about one forgotten evening. Maya asked for one planned date each week, with honest notice if either needed to change it.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "city street at dusk",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Daniel admitted that he had been avoiding plans because he feared promising time he might not have. Avoidance had seemed easier than disappointing her directly.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "confused",
+          "background": "park path in late afternoon",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "That explanation mattered, but it did not automatically repair the hurt. Maya needed to see whether his words would become dependable actions.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment balcony",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "Sometimes a relationship feels distant not because affection has vanished, but because everyday effort has become uneven. If this story feels familiar, consider liking the video and subscribing for more relationship stories.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in grocery store: the man and woman are sharing a quiet moment at a table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "neutral",
+          "background": "grocery store",
+          "objects": [
+            "letter"
+          ]
+        }
+      },
+      {
+        "narration": "Over the next week, Daniel suggested a simple dinner on Wednesday. He chose the place, checked the time, and put it on their shared calendar.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "tired",
+          "background": "city street at dusk",
+          "objects": [
+            "photo"
+          ]
+        }
+      },
+      {
+        "narration": "Maya noticed the effort, but she resisted treating one good evening as proof that everything had changed. Trust in a pattern takes more than a single gesture.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "phone"
+          ]
+        }
+      },
+      {
+        "narration": "The following week, Daniel had to cancel because a work deadline moved. This time he told her early and suggested another evening instead of leaving her to ask.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "relieved",
+          "background": "apartment balcony",
+          "objects": [
+            "coffee cup"
+          ]
+        }
+      },
+      {
+        "narration": "That small difference felt important. The problem had never been that life sometimes interrupted their plans; it was that Maya had been carrying the uncertainty alone.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental establishing shot of grocery store, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "expression": "longing",
+          "background": "grocery store",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She also considered her own part. She had often said everything was fine when she felt disappointed, hoping Daniel would notice without being told.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "city street at dusk",
+          "objects": [
+            "car keys"
+          ]
+        }
+      },
+      {
+        "narration": "That habit protected her from an awkward conversation in the moment, but it gave him little chance to understand what she needed.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "peaceful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "They began making plans together, rather than assigning one person the job of keeping the relationship active. Some weeks Daniel initiated; other weeks Maya did.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment balcony",
+          "objects": [
+            "flowers"
+          ]
+        }
+      },
+      {
+        "narration": "The balance was not measured by an exact fifty-fifty split. It was measured by whether both people showed interest and took responsibility for shared time.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in grocery store: the man and woman are sharing a quiet moment at a table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "grocery store",
+          "objects": [
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "Daniel still had demanding weeks. Maya still sometimes felt anxious when a plan changed. The difference was that they could talk about it without turning it into a verdict on their love.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "city street at dusk",
+          "objects": [
+            "umbrella"
+          ]
+        }
+      },
+      {
+        "narration": "She learned to ask directly instead of silently testing whether he would remember. He learned that a vague promise could leave someone feeling unimportant.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "confused",
+          "background": "park path in late afternoon",
+          "objects": [
+            "mirror"
+          ]
+        }
+      },
+      {
+        "narration": "Neither discovery made them perfect. It gave them a clearer way to respond when ordinary pressure began to crowd out their connection.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment balcony",
+          "objects": [
+            "clock"
+          ]
+        }
+      },
+      {
+        "narration": "One month later, Daniel surprised Maya with tickets for a small concert. He had checked her schedule first and chosen a night they were both free.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental establishing shot of grocery store, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "expression": "neutral",
+          "background": "grocery store",
+          "objects": []
+        }
+      },
+      {
+        "narration": "She thanked him, then told him that the thought behind the plan mattered more than the concert itself. He said he finally understood what she had been trying to explain.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "tired",
+          "background": "city street at dusk",
+          "objects": [
+            "chair"
+          ]
+        }
+      },
+      {
+        "narration": "Their calendar did not become full of elaborate dates. It held modest things: a walk, breakfast out, and an evening with phones put away.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "sofa"
+          ]
+        }
+      },
+      {
+        "narration": "Maya stopped interpreting every quiet day as evidence that Daniel no longer cared. Daniel stopped assuming that living together meant connection would take care of itself.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "relieved",
+          "background": "apartment balcony",
+          "objects": [
+            "bed"
+          ]
+        }
+      },
+      {
+        "narration": "Their relationship improved because both could name the problem, acknowledge its impact, and make practical changes without pretending stress would disappear.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in grocery store: the man and woman are sharing a quiet moment at a table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "longing",
+          "background": "grocery store",
+          "objects": [
+            "table"
+          ]
+        }
+      },
+      {
+        "narration": "Effort is not a performance or a scorecard. But when one person is always reaching and the other rarely responds, the imbalance deserves an honest conversation.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "city street at dusk",
+          "objects": [
+            "calendar"
+          ]
+        }
+      },
+      {
+        "narration": "Have you experienced this? Leave a comment about what helped you. Next, watch “When an Ex Comes Back Like Nothing Happened.”",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are standing near a window in a careful conversation. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "peaceful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "letter"
+          ]
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "couple",
+      "action": "Horizontal 16:9 cinematic thumbnail composition. Place the man and woman on the RIGHT third of the frame, with strong emotional contrast and uncluttered negative space on the LEFT for text overlay. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adults, natural skin texture, expressive but restrained faces, professional cinematic lighting, no text, no watermark.",
+      "expression": "hurt",
+      "background": "plain",
+      "objects": []
+    }
+  },
+  "short": {
+    "title": "The Moment He Stopped Making Plans #Shorts",
+    "narration": "He did not stop being affectionate. He stopped making plans. At first, she blamed his workload, then the busy weeks became a pattern. She was always suggesting dinner, checking dates, and asking whether Saturday was still happening. He usually said yes, but rarely took the lead. When she stopped asking, nothing was planned. That was the moment she realized the issue was not one cancelled evening; it was the responsibility for connection falling on one person. She told him, “I miss feeling that you look forward to time with me.” He explained that stress had made him avoid promising anything. His explanation mattered, but so did what happened next. He began suggesting realistic plans and giving her notice when something changed. Effort is not about counting who planned the most dates. It is about whether both people show interest and share responsibility. The full story is on my channel. Follow for more relationship stories.",
+    "description": "A concise relationship story about a woman notices her boyfriend has stopped initiating dates; the story explores effort, stress, and how to ask for clarity without assuming rejection. The Short offers one practical insight and an everyday example without assuming that one action reveals everything about a person's feelings. For the fuller story, context, and conversation, watch the long video on this channel.",
+    "tags": [
+      "shorts",
+      "relationships",
+      "love",
+      "dating",
+      "couples"
+    ],
+    "target_seconds": 60,
+    "scenes": [
+      {
+        "narration": "He did not stop being affectionate. He stopped making plans. At first, she blamed his workload, then the busy weeks became a pattern.",
+        "camera": "zoom_out",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sitting apart and looking toward each other. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "sad",
+          "background": "city street at dusk",
+          "objects": [
+            "coffee cup"
+          ]
+        }
+      },
+      {
+        "narration": "She was always suggesting dinner, checking dates, and asking whether Saturday was still happening. He usually said yes, but rarely took the lead.",
+        "camera": "pan_right",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in park path in late afternoon: the woman is looking toward the doorway. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "confused",
+          "background": "park path in late afternoon",
+          "objects": [
+            "laptop"
+          ]
+        }
+      },
+      {
+        "narration": "When she stopped asking, nothing was planned. That was the moment she realized the issue was not one cancelled evening; it was the responsibility for connection falling on one person.",
+        "camera": "pan_up",
+        "visual": {
+          "character": "man",
+          "action": "Medium single cinematic shot in apartment balcony: the man is sitting with his phone resting on the table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "hurt",
+          "background": "apartment balcony",
+          "objects": [
+            "car keys"
+          ]
+        }
+      },
+      {
+        "narration": "She told him, “I miss feeling that you look forward to time with me.” He explained that stress had made him avoid promising anything.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in grocery store: the man and woman are sharing a quiet moment at a table. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "neutral",
+          "background": "grocery store",
+          "objects": [
+            "book"
+          ]
+        }
+      },
+      {
+        "narration": "His explanation mattered, but so did what happened next. He began suggesting realistic plans and giving her notice when something changed.",
+        "camera": "pan_down",
+        "visual": {
+          "character": "woman",
+          "action": "Medium single cinematic shot in city street at dusk: the woman is sitting quietly and reflecting. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "tired",
+          "background": "city street at dusk",
+          "objects": [
+            "flowers"
+          ]
+        }
+      },
+      {
+        "narration": "Effort is not about counting who planned the most dates. It is about whether both people show interest and share responsibility.",
+        "camera": "zoom_in",
+        "visual": {
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are standing near a window in a careful conversation. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "hopeful",
+          "background": "park path in late afternoon",
+          "objects": [
+            "jacket"
+          ]
+        }
+      },
+      {
+        "narration": "The full story is on my channel. Follow for more relationship stories.",
+        "camera": "pan_left",
+        "visual": {
+          "character": "none",
+          "action": "Wide environmental establishing shot of apartment balcony, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "relieved",
+          "background": "apartment balcony",
+          "objects": []
+        }
+      }
+    ],
+    "thumbnail_visual": {
+      "character": "couple",
+      "action": "Vertical 9:16 thumbnail, simple centered composition with clean space at the top for text. The man: A 32-year-old man with an oval face, short dark brown hair brushed slightly to the side, light stubble, brown eyes, a medium athletic build, wearing a charcoal overshirt over a black T-shirt and dark jeans, with a small scar through his right eyebrow. The woman: A 30-year-old woman with a softly angular face, shoulder-length chestnut hair with a natural wave, hazel eyes, a slim average build, wearing a cream knit sweater, dark straight-leg jeans, and small silver hoop earrings. Photorealistic adults, natural expressions, realistic skin texture, strong cinematic contrast, no text, no watermark.",
+      "expression": "thoughtful",
+      "background": "plain",
+      "objects": []
+    }
+  }
+}
