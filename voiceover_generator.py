@@ -1,6 +1,12 @@
+"""Generate narration with Microsoft Edge TTS.
+
+Channel voice: a warm, mature American female storyteller.
+Override with the TTS_VOICE environment variable if needed.
+Note: daily.yml currently sets TTS_VOICE=en-GB-RyanNeural (male British),
+which overrides this default — remove that line or change it there too.
+"""
 import asyncio
 import os
-import random
 import time
 from pathlib import Path
 
@@ -8,24 +14,44 @@ import edge_tts
 
 from common import clean_for_speech, load_json
 
-# Fixed channel voice: a mature, calm American man. Change it with the TTS_VOICE environment variable.
-DEFAULT_VOICE = "en-US-ChristopherNeural"
+# Warm, mature American female narrator — the channel's default identity.
+DEFAULT_VOICE = "en-US-AvaNeural"
+
+# Alternative warm American female voices (all en-US, all female).
 VOICES = [
-    "en-US-ChristopherNeural", "en-US-GuyNeural", "en-US-EricNeural",
-    "en-GB-RyanNeural", "en-AU-WilliamNeural",
+    "en-US-AvaNeural",       # warm, expressive (default)
+    "en-US-AriaNeural",      # warm, natural conversational
+    "en-US-EmmaNeural",      # warm, emotionally expressive
+    "en-US-JennyNeural",     # warm, friendly, familiar
+    "en-US-MichelleNeural",  # mature, calm
+    "en-US-MonicaNeural",    # warm, calm
+    "en-US-NancyNeural",     # gentle, mature
+    "en-US-SaraNeural",      # soft, soothing
 ]
 
+# Slight slowing reads better for storytelling and keeps ~8s/scene pacing natural.
+DEFAULT_RATE = "-4%"
+DEFAULT_PITCH = "+0Hz"
+DEFAULT_VOLUME = "+0%"
 
-async def generate_audio(text, output_file, voice):
-    communicate = edge_tts.Communicate(text, voice)
+
+async def generate_audio(text, output_file, voice,
+                         rate=DEFAULT_RATE, pitch=DEFAULT_PITCH, volume=DEFAULT_VOLUME):
+    try:
+        communicate = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, volume=volume)
+    except TypeError:
+        # Older edge-tts versions do not accept rate/pitch/volume.
+        communicate = edge_tts.Communicate(text, voice)
     await communicate.save(output_file)
 
 
-def generate_with_retry(text, output_file, voice, tries=4):
+def generate_with_retry(text, output_file, voice, tries=4,
+                        rate=DEFAULT_RATE, pitch=DEFAULT_PITCH, volume=DEFAULT_VOLUME):
     """edge-tts sometimes fails for a moment (no audio received). Try again."""
     for attempt in range(1, tries + 1):
         try:
-            asyncio.run(generate_audio(text, output_file, voice))
+            asyncio.run(generate_audio(text, output_file, voice,
+                                       rate=rate, pitch=pitch, volume=volume))
             if Path(output_file).exists() and Path(output_file).stat().st_size > 0:
                 return
             raise RuntimeError("audio file is empty")
@@ -48,8 +74,14 @@ def main():
         raise FileNotFoundError("No scene plan files found in output/scene_plans/")
 
     # One voice for the whole run, so the Short and the long video sound like the same channel.
-    voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE   # one fixed voice = one channel identity
-    print(f"Selected voice for this run: {voice}")
+    voice = os.getenv("TTS_VOICE") or DEFAULT_VOICE
+    rate = os.getenv("TTS_RATE", DEFAULT_RATE)
+    pitch = os.getenv("TTS_PITCH", DEFAULT_PITCH)
+    volume = os.getenv("TTS_VOLUME", DEFAULT_VOLUME)
+
+    print(f"Selected voice for this run: {voice}", flush=True)
+    if voice not in VOICES:
+        print(f"Note: '{voice}' is not in the built-in female voice list; using it anyway.", flush=True)
 
     for plan_file in plan_files:
         video_type = plan_file.name.replace("_scene_plan.json", "")
@@ -64,10 +96,11 @@ def main():
             raise RuntimeError(f"No narration text for {video_type}")
 
         output_audio_path = audio_dir / f"{video_type}_narration.mp3"
-        generate_with_retry(text, str(output_audio_path), voice)
-        print(f"Successfully created {output_audio_path}")
+        generate_with_retry(text, str(output_audio_path), voice,
+                            rate=rate, pitch=pitch, volume=volume)
+        print(f"Successfully created {output_audio_path}", flush=True)
 
-    print("Voiceover generation complete!")
+    print("Voiceover generation complete!", flush=True)
 
 
 if __name__ == "__main__":
