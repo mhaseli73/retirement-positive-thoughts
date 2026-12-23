@@ -25,19 +25,27 @@ ENDPOINT = (
 )
 FORCE = os.getenv("FORCE_REGENERATE", "0") == "1"
 
-# Retirement Channel Style: Serious, realistic, dignified.
-# UPDATED: Forces medium/wide shots to show the environment instead of tight close-ups.
+# Romance channel style: photorealistic cinematic film stills.
+# The scene `action` written by the package author already contains the full
+# self-contained shot description (characters, positions, lighting, framing).
 STYLE_PREFIX = (
-    "Cinematic documentary photography, ultra-realistic, "
+    "Photorealistic cinematic film still photography, ultra-realistic, "
+    "realistic skin texture, realistic body proportions, natural body language, "
     "medium shot, wide environmental shot, showing the background and surroundings, "
-    "natural dramatic lighting, 35mm lens, "
-    "dignified, emotional, raw and authentic, "
+    "35mm lens, natural cinematic lighting, emotionally authentic, "
+    "balanced centered composition, "
 )
 STYLE_SUFFIX = (
     ", clear emotional focal point, "
+    "no cartoon, no illustration, no anime, no plastic skin, no collage, no split screen, "
     "absolutely no text, no letters, no numbers, no words, "
     "no signature, no watermark, no logo"
 )
+
+# Character values that mean "no person in the shot".
+_NO_PERSON = {"none", "object_only", "no_character"}
+# Backgrounds that mean "clean/empty" — no setting line is added.
+_PLAIN_BG = {"", "plain", "white", "studio", "blank", "none"}
 
 
 def _as_list(value):
@@ -48,45 +56,109 @@ def _as_list(value):
     return list(value)
 
 
-def build_prompt(visual: dict, for_thumbnail: bool = False) -> str:
+def _ensure_period(text: str) -> str:
+    text = (text or "").strip()
+    if not text:
+        return text
+    return text if text[-1] in ".!?" else text + "."
+
+
+def _action_has_subject(action: str) -> bool:
+    """Heuristic: does the action text already describe the person(s)?
+
+    The romance master prompt requires the action to be a complete, independently
+    usable prompt with full character descriptions. We detect that case and use
+    the action verbatim instead of prepending a generic subject.
+    """
+    low = f" {action.lower()} "
+    markers = (
+        " man ", " woman ", " person ", " couple ", " people ", " guy ", " girl ",
+        " boyfriend ", " girlfriend ", " husband ", " wife ", " year-old ", " yr-old ",
+    )
+    if any(m in low for m in markers):
+        return True
+    starts = ("a man", "a woman", "a young", "an older", "a couple", "two ",
+              "a 1", "a 2", "a 3", "a 4", "a 5", "a 6", "a 7", "an adult")
+    return action.lower().startswith(starts)
+
+
+def _subject_phrase(character: str, action: str) -> str:
+    """Fallback generic subject used only when `action` is a short phrase."""
+    verb = (action or "standing").strip()
+    if character == "senior_man":
+        return f"A photorealistic elderly man {verb}"
+    if character == "senior_woman":
+        return f"A photorealistic elderly woman {verb}"
+    if character in ("man", "male", "guy", "boyfriend", "husband"):
+        return f"A photorealistic adult man {verb}"
+    if character in ("woman", "female", "girl", "girlfriend", "wife"):
+        return f"A photorealistic adult woman {verb}"
+    if character in ("couple", "two", "both"):
+        return f"A photorealistic adult couple {verb}"
+    return f"A photorealistic adult {verb}"
+
+
+def build_prompt(visual: dict, for_thumbnail: bool = False, vertical: bool = False) -> str:
     """Convert a scene's visual dict into a natural-language image prompt."""
-    character = str(visual.get("character", "senior_person")).lower()
+    character = str(visual.get("character", "")).strip().lower()
     action = str(visual.get("action", "")).strip()
     expression = str(visual.get("expression", "neutral")).strip()
     background = str(visual.get("background", "plain")).strip()
-    objects = _as_list(visual.get("objects"))
+    objects = [str(o).strip() for o in _as_list(visual.get("objects")) if str(o).strip()]
 
     parts = [STYLE_PREFIX]
+    action_l = action.lower()
 
     if for_thumbnail:
-        parts.append(
-            "Wide cinematic composition. Main subject positioned on the RIGHT third "
-            "of the frame, filling roughly 45% of the frame height. "
-            "The LEFT two-thirds is mostly open, uncluttered background. "
-            "Strong, emotional, serious expression. Dramatic cinematic lighting. "
-        )
-
-    if character in ("none", "object_only", "no_character"):
-        if action:
-            parts.append(f"Still-life composition: {action}. ")
-        if objects:
-            parts.append(f"Showing {', '.join(objects)}. ")
-    else:
-        subject = action or "standing"
-        
-        # UPDATED: Handle specific genders based on the JSON
-        if character == "senior_man":
-            parts.append(f"A photorealistic elderly man {subject}. ")
-        elif character == "senior_woman":
-            parts.append(f"A photorealistic elderly woman {subject}. ")
+        if vertical:
+            parts.append(
+                "Vertical 9:16 composition. Main subject centered in the middle of the frame, "
+                "filling roughly 55% of the frame height. The top third is open, uncluttered "
+                "background for text overlay. Strong visual contrast, dramatic cinematic lighting. "
+            )
         else:
-            parts.append(f"A photorealistic elderly person {subject}. ")
-            
-        parts.append(f"The person has a {expression} expression. ")
-        if objects:
-            parts.append(f"Including {', '.join(objects)}. ")
+            parts.append(
+                "Horizontal 16:9 composition. Main subject positioned on the RIGHT third "
+                "of the frame, filling roughly 45% of the frame height. "
+                "The LEFT two-thirds is mostly open, uncluttered background for text overlay. "
+                "Strong emotional expression, dramatic cinematic lighting. "
+            )
+    elif vertical:
+        # Short-video scene canvas is 9:16; keep the subject centered so the
+        # square FLUX output survives the center-crop to 1080x1920.
+        if "9:16" not in action_l and "vertical" not in action_l:
+            parts.append("Vertical 9:16 framing, subject centered. ")
 
-    parts.append(f"Setting: {background}. ")
+    if character in _NO_PERSON:
+        if action:
+            parts.append(f"{_ensure_period(action)} ")
+        else:
+            parts.append("Still-life composition of a meaningful everyday object. ")
+        missing_objects = [o for o in objects if o.lower() not in action_l]
+        if missing_objects:
+            parts.append(f"Showing {', '.join(missing_objects)}. ")
+    else:
+        if action:
+            if _action_has_subject(action):
+                # The package author wrote a complete self-contained prompt.
+                parts.append(f"{_ensure_period(action)} ")
+            else:
+                # Backwards compatibility with short-phrase actions.
+                parts.append(f"{_ensure_period(_subject_phrase(character, action))} ")
+        else:
+            parts.append(f"{_ensure_period(_subject_phrase(character, 'standing'))} ")
+
+        if expression and expression.lower() not in action_l:
+            parts.append(f"Expression and emotional tone: {expression}. ")
+
+        missing_objects = [o for o in objects if o.lower() not in action_l]
+        if missing_objects:
+            parts.append(f"Visible details: {', '.join(missing_objects)}. ")
+
+    bg = background.strip().lower()
+    if bg not in _PLAIN_BG and bg not in action_l:
+        parts.append(f"Setting: {background}. ")
+
     parts.append(STYLE_SUFFIX)
     return "".join(parts)
 
@@ -112,7 +184,7 @@ def generate_image(prompt: str) -> bytes:
                 b64 = result.get("image") if isinstance(result, dict) else None
                 if not b64:
                     raise RuntimeError(f"No image in response: {str(data)[:300]}")
-                
+
                 time.sleep(2)  # Prevents rapid-fire Cloudflare blocks
                 return base64.b64decode(b64)
 
@@ -210,7 +282,7 @@ def main():
                 cached += 1
                 continue
 
-            prompt = build_prompt(scene.get("visual", {}))
+            prompt = build_prompt(scene.get("visual", {}), vertical=is_short)
             print(f"  [{video_type} scene {scene['scene_id']}] generating...")
             raw = generate_image(prompt)
             save_jpeg(raw, path, final_size)
@@ -224,7 +296,8 @@ def main():
             print(f"  [cached] {thumb_path.name}")
             cached += 1
         else:
-            prompt = build_prompt(data.get("thumbnail_visual", {}), for_thumbnail=True)
+            prompt = build_prompt(data.get("thumbnail_visual", {}),
+                                  for_thumbnail=True, vertical=is_short)
             print(f"  [{video_type} thumbnail] generating...")
             raw = generate_image(prompt)
             save_jpeg(raw, thumb_path, final_size)
