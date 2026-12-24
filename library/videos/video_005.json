@@ -22,14 +22,14 @@
   "long": {
     "title": "Why She Feels Lonely Even When He Is Beside Her",
     "narration": "At a crowded restaurant, Noah sat across from Emma while she described her day. He nodded, checked the screen of his phone, and asked whether she had ordered dessert. She answered politely, but the familiar loneliness followed her home. They had spent the evening together, yet she felt she had barely reached him. Noah was not cruel or openly distant. He worked hard, helped around the apartment, and usually remembered practical things that mattered. Emma struggled to explain what was missing without sounding ungrateful. She did not want a perfect partner; she wanted to feel that her inner life mattered to him. Over time, their conversations had become lists of tasks: groceries, bills, appointments, and what time each would be home. When Emma tried to share a worry, Noah often offered a quick solution. He believed he was helping, but she sometimes wanted him to stay with the feeling first. She began sharing less. Noah interpreted her quietness as a sign that she was doing fine, while Emma felt increasingly invisible. One night, she sat beside him on the sofa and said she missed talking in a way that was not about organizing their lives. Noah looked surprised. He said they talked every day. Emma explained that the number of words was not the same as emotional closeness. She described a recent moment when she had been nervous about a presentation. He had told her to prepare more, then changed the subject. She had wanted him to ask how she felt, listen for a while, and show that he understood why it mattered. Noah admitted that he often moved quickly into problem-solving because he felt useful when he could offer an answer. Emma said advice could be welcome, but she wanted him to check first. Sometimes she needed comfort; sometimes she wanted help thinking. They agreed to try a short conversation each evening without phones or household planning. It was an experiment, not a test of love. The first few evenings felt awkward. Noah asked broad questions and Emma answered with brief updates, unsure how much to share. Then he asked what had stayed on her mind that day and waited without interrupting. Emma told him about a difficult exchange with a colleague. He listened, asked what part had been hardest, and resisted turning the story into a list of solutions. Emotional loneliness can happen inside a relationship when partners stop feeling known by each other. It does not automatically mean affection has disappeared. If this story feels familiar, consider liking the video and subscribing for more relationship stories. Noah learned that listening was not passive. It required attention, curiosity, and the willingness to hear something without immediately fixing it. Emma also recognized that she had been expecting him to guess what she needed. She began saying, “I need you to listen, not solve this yet.” That sentence made their conversations clearer. Noah did not have to guess, and Emma did not have to hide her disappointment until it became resentment. They also made room for ordinary affection: a hand on the shoulder, a shared walk, and a question that was not followed by checking a notification. Not every evening became deep or meaningful. Some conversations were brief, and sometimes one of them was too tired to engage fully. When that happened, they tried to say so honestly and choose another time, rather than pretending to listen while mentally elsewhere. Emma began asking Noah about his own worries too. She realized that emotional closeness had to move in both directions. He shared that he sometimes felt he could never do enough, so he avoided conversations where he expected to be criticized. Emma acknowledged that her frustration had sometimes come out as a long list of what he was doing wrong. They worked on making room for both experiences without deciding whose loneliness counted more. After several weeks, Emma noticed she was telling him small things again: an amusing moment on the train, a fear she had not named, a plan she was excited about. Noah noticed that he felt closer too. He was not simply completing tasks beside her; he was learning what her days felt like from the inside. Their connection grew through repeated moments of attention, not one dramatic date or perfect conversation. Being physically present is valuable, but emotional presence asks for something more: genuine attention to the person sharing the room. Have you experienced this? Leave a comment about what helped you. Next, watch “He Wants Commitment, But She Keeps Asking for More Time.”",
-    "description": "This romantic relationship story explores a woman feels emotionally unseen in a long-term relationship; the story distinguishes physical presence from emotional connection and explores a direct conversation. It follows two partners through the moments that make the situation difficult, the assumptions that deepen the distance, and the conversation that helps them see what is really happening. Rather than treating one behavior as proof of someone's feelings or intentions, the story considers several possible explanations and focuses on what the partners can communicate, observe, and decide together.\n\nThe central message is practical: emotional connection depends on honesty, respect, and actions that match words over time. There is no single script that works for every couple, and a meaningful outcome does not always mean staying together. The goal is to recognize the pattern more clearly and make a thoughtful next decision.",
+    "description": "This romantic relationship story explores how a woman can feel emotionally unseen even in a long-term relationship, and how physical presence is not the same as emotional connection. It follows a couple through an ordinary dinner where he checks his phone, a pattern of practical conversations, and the quiet distance that grows when a worry is answered with a quick solution instead of attention. The story then follows the direct conversation that changes things: a simple request to listen before fixing, a short phone-free conversation each evening, and the small repeated moments of attention that slowly rebuild closeness. Rather than blaming one partner or treating a single habit as proof of lost love, it considers what both people can communicate, observe, and change together.\n\nThe central message is practical: emotional loneliness inside a relationship does not automatically mean affection has disappeared, and feeling understood should not be a one-way responsibility. There is no single script that works for every couple, and the goal is to recognize the pattern more clearly, name what kind of support is needed, and make a thoughtful next decision.",
     "tags": [
-      "romantic relationships",
-      "relationship advice",
-      "couples",
+      "emotional loneliness",
+      "feeling unseen",
       "emotional connection",
-      "communication",
-      "dating and love"
+      "relationships",
+      "listening",
+      "couples communication"
     ],
     "target_seconds": 300,
     "scenes": [
@@ -38,11 +38,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "warm",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot at a small restaurant table in the evening: the woman leans forward describing her day, while the man nods but glances down at the phone in his hand, a dessert menu between them. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "distant",
+          "background": "restaurant in the evening",
           "objects": [
-            "flowers"
+            "phone",
+            "table"
           ]
         }
       },
@@ -51,12 +52,10 @@
         "camera": "pan_left",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in bedroom at night: the man and woman are standing near a window in a careful conversation. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "peaceful",
-          "background": "bedroom at night",
-          "objects": [
-            "jacket"
-          ]
+          "action": "Medium two-person cinematic shot on a quiet city street at night: the man and woman walk side by side toward home, both quiet, a noticeable small distance between them, streetlights glowing. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "quiet city street at night",
+          "objects": []
         }
       },
       {
@@ -64,11 +63,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "worried",
-          "background": "quiet evening interior",
+          "action": "Medium single cinematic shot in an apartment kitchen in the evening: the man stands at the counter putting away groceries, practical and focused, a dish towel over his shoulder. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "neutral",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "umbrella"
+            "plant",
+            "table"
           ]
         }
       },
@@ -76,11 +76,14 @@
         "narration": "Emma struggled to explain what was missing without sounding ungrateful. She did not want a perfect partner; she wanted to feel that her inner life mattered to him.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of coffee shop by a rainy window, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "character": "woman",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits on the sofa holding a cup of tea, looking thoughtful and a little lost. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
           "expression": "thoughtful",
-          "background": "coffee shop by a rainy window",
-          "objects": []
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa",
+            "tea cup"
+          ]
         }
       },
       {
@@ -88,11 +91,13 @@
         "camera": "pan_up",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the couple sits with a calendar and two cups between them, talking through logistics rather than feelings. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "tired",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "clock"
+            "calendar",
+            "table",
+            "coffee cup"
           ]
         }
       },
@@ -100,12 +105,12 @@
         "narration": "When Emma tried to share a worry, Noah often offered a quick solution. He believed he was helping, but she sometimes wanted him to stay with the feeling first.",
         "camera": "zoom_in",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "confused",
-          "background": "bedroom at night",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman leans forward sharing a worry, while the man gestures with an immediate solution, both on the sofa. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment living room at evening",
           "objects": [
-            "window"
+            "sofa"
           ]
         }
       },
@@ -113,12 +118,13 @@
         "narration": "She began sharing less. Noah interpreted her quietness as a sign that she was doing fine, while Emma felt increasingly invisible.",
         "camera": "pan_down",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Wide two-person cinematic shot in an apartment living room at evening: the woman sits quietly at one end of the sofa, while the man sits at the other end looking at his phone, the space between them noticeable. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "apartment living room at evening",
           "objects": [
-            "chair"
+            "sofa",
+            "phone"
           ]
         }
       },
@@ -127,9 +133,9 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in coffee shop by a rainy window: the man and woman are sharing a quiet moment at a table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "neutral",
-          "background": "coffee shop by a rainy window",
+          "action": "Medium two-person cinematic shot in an apartment living room at night: the woman sits close beside the man on the sofa, turned toward him as she speaks honestly, while he listens with a slightly surprised expression. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at night",
           "objects": [
             "sofa"
           ]
@@ -140,11 +146,11 @@
         "camera": "pan_left",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "tired",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot in an apartment living room at night: the man looks surprised, one hand resting on the sofa arm, while the woman explains calmly beside him. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "surprised",
+          "background": "apartment living room at night",
           "objects": [
-            "bed"
+            "sofa"
           ]
         }
       },
@@ -153,10 +159,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "hopeful",
-          "background": "bedroom at night",
+          "action": "Medium single cinematic shot at an apartment kitchen table in the evening: the woman sits with a laptop and a cup of coffee, speaking about the presentation worry, her expression anxious. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "anxious",
+          "background": "apartment kitchen at evening",
           "objects": [
+            "laptop",
+            "coffee cup",
             "table"
           ]
         }
@@ -165,12 +173,12 @@
         "narration": "She had wanted him to ask how she felt, listen for a while, and show that he understood why it mattered.",
         "camera": "pan_right",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "relieved",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks, and the man turns toward her to listen closely, both on the sofa, no phone in sight. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "apartment living room at evening",
           "objects": [
-            "calendar"
+            "sofa"
           ]
         }
       },
@@ -178,11 +186,14 @@
         "narration": "Noah admitted that he often moved quickly into problem-solving because he felt useful when he could offer an answer.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of coffee shop by a rainy window, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
-          "expression": "longing",
-          "background": "coffee shop by a rainy window",
-          "objects": []
+          "character": "man",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the man sits on the sofa with a coffee cup, looking down thoughtfully as he admits something honest. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa",
+            "coffee cup"
+          ]
         }
       },
       {
@@ -190,11 +201,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman explains gently while the man listens on the sofa, both calm. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
           "expression": "warm",
-          "background": "car interior at night",
+          "background": "apartment living room at evening",
           "objects": [
-            "photo"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -202,11 +214,12 @@
         "narration": "They agreed to try a short conversation each evening without phones or household planning. It was an experiment, not a test of love.",
         "camera": "pan_down",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "peaceful",
-          "background": "bedroom at night",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits on the sofa with two phones placed face down on the coffee table, agreeing on a phone-free conversation. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
+            "sofa",
             "phone"
           ]
         }
@@ -215,12 +228,13 @@
         "narration": "The first few evenings felt awkward. Noah asked broad questions and Emma answered with brief updates, unsure how much to share.",
         "camera": "zoom_in",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "worried",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at night: the couple sits on the sofa, both slightly unsure and awkward, each holding a cup. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "neutral",
+          "background": "apartment living room at night",
           "objects": [
-            "coffee cup"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -229,11 +243,11 @@
         "camera": "pan_left",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in coffee shop by a rainy window: the man and woman are sharing a quiet moment at a table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "action": "Medium two-person cinematic shot in an apartment living room at night: the woman speaks about a difficult exchange with a colleague while the man listens patiently on the sofa, leaning toward her. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
           "expression": "thoughtful",
-          "background": "coffee shop by a rainy window",
+          "background": "apartment living room at night",
           "objects": [
-            "laptop"
+            "sofa"
           ]
         }
       },
@@ -242,11 +256,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the woman speaks and the man listens with real attention, two cups on the table, his phone set aside. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "car keys"
+            "table",
+            "coffee cup"
           ]
         }
       },
@@ -255,10 +270,11 @@
         "camera": "pan_right",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "confused",
-          "background": "bedroom at night",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits alone on the sofa with a book in her lap, looking thoughtful and quietly sad. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "apartment living room at evening",
           "objects": [
+            "sofa",
             "book"
           ]
         }
@@ -267,12 +283,13 @@
         "narration": "If this story feels familiar, consider liking the video and subscribing for more relationship stories.",
         "camera": "pan_up",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room in warm evening light: the couple sits together on the sofa, calm and closer, a plant by the window. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room in warm evening light",
           "objects": [
-            "flowers"
+            "sofa",
+            "plant"
           ]
         }
       },
@@ -280,11 +297,13 @@
         "narration": "Noah learned that listening was not passive. It required attention, curiosity, and the willingness to hear something without immediately fixing it.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of coffee shop by a rainy window, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
-          "expression": "neutral",
-          "background": "coffee shop by a rainy window",
-          "objects": []
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man leans in toward the woman on the sofa, listening with genuine curiosity. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa"
+          ]
         }
       },
       {
@@ -292,11 +311,12 @@
         "camera": "pan_down",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "tired",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks clearly and calmly to the man on the sofa, one hand gently raised. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "umbrella"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -304,12 +324,12 @@
         "narration": "That sentence made their conversations clearer. Noah did not have to guess, and Emma did not have to hide her disappointment until it became resentment.",
         "camera": "zoom_in",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "hopeful",
-          "background": "bedroom at night",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits on the sofa in an open, honest conversation, both relaxed and clearer. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "relieved",
+          "background": "apartment living room at evening",
           "objects": [
-            "mirror"
+            "sofa"
           ]
         }
       },
@@ -317,13 +337,11 @@
         "narration": "They also made room for ordinary affection: a hand on the shoulder, a shared walk, and a question that was not followed by checking a notification.",
         "camera": "pan_left",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "relieved",
-          "background": "quiet evening interior",
-          "objects": [
-            "clock"
-          ]
+          "character": "couple",
+          "action": "Medium two-person cinematic shot on a park path in late afternoon: the man and woman walk together, his hand resting gently on her shoulder, both relaxed. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "park path in late afternoon",
+          "objects": []
         }
       },
       {
@@ -331,11 +349,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in coffee shop by a rainy window: the man and woman are sharing a quiet moment at a table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "longing",
-          "background": "coffee shop by a rainy window",
+          "action": "Medium two-person cinematic shot in an apartment living room at night: the couple sits on the sofa looking tired, a brief and quiet conversation between them. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "tired",
+          "background": "apartment living room at night",
           "objects": [
-            "window"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -344,11 +363,12 @@
         "camera": "pan_right",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "warm",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks honestly while the man nods, both calm, a calendar on the table beside them. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "chair"
+            "sofa",
+            "calendar"
           ]
         }
       },
@@ -356,10 +376,10 @@
         "narration": "Emma began asking Noah about his own worries too. She realized that emotional closeness had to move in both directions.",
         "camera": "pan_up",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "peaceful",
-          "background": "bedroom at night",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman turns toward the man on the sofa, asking about his worries, and he begins to open up. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
             "sofa"
           ]
@@ -370,11 +390,11 @@
         "camera": "zoom_in",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the man sits on the sofa, speaking honestly with a vulnerable, worried expression. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
           "expression": "worried",
-          "background": "quiet evening interior",
+          "background": "apartment living room at evening",
           "objects": [
-            "bed"
+            "sofa"
           ]
         }
       },
@@ -382,11 +402,14 @@
         "narration": "Emma acknowledged that her frustration had sometimes come out as a long list of what he was doing wrong.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of coffee shop by a rainy window, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks with an apologetic, honest expression while the man listens on the sofa. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
           "expression": "thoughtful",
-          "background": "coffee shop by a rainy window",
-          "objects": []
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa",
+            "journal"
+          ]
         }
       },
       {
@@ -394,11 +417,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits close together on the sofa, both open and calm, each holding a cup. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "calendar"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -406,25 +430,23 @@
         "narration": "After several weeks, Emma noticed she was telling him small things again: an amusing moment on the train, a fear she had not named, a plan she was excited about.",
         "camera": "pan_left",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "confused",
-          "background": "bedroom at night",
-          "objects": [
-            "letter"
-          ]
+          "character": "couple",
+          "action": "Medium two-person cinematic shot on a city street in the afternoon: the woman talks animatedly while the man walks beside her listening with a smile. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "city street in the afternoon",
+          "objects": []
         }
       },
       {
         "narration": "Noah noticed that he felt closer too. He was not simply completing tasks beside her; he was learning what her days felt like from the inside.",
         "camera": "zoom_out",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man looks warmly at the woman on the sofa, his hand resting near hers. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "photo"
+            "sofa"
           ]
         }
       },
@@ -433,10 +455,11 @@
         "camera": "pan_right",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in coffee shop by a rainy window: the man and woman are sharing a quiet moment at a table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "neutral",
-          "background": "coffee shop by a rainy window",
+          "action": "Medium two-person cinematic shot in an apartment living room in warm evening light: the couple sits on the sofa in easy conversation, phones set aside on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room in warm evening light",
           "objects": [
+            "sofa",
             "phone"
           ]
         }
@@ -446,10 +469,11 @@
         "camera": "pan_up",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "tired",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the couple sits across from each other, fully attentive, cups between them. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
           "objects": [
+            "table",
             "coffee cup"
           ]
         }
@@ -459,11 +483,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in bedroom at night: the man and woman are standing near a window in a careful conversation. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "hopeful",
-          "background": "bedroom at night",
+          "action": "Medium two-person cinematic shot in an apartment living room by a window in warm evening light: the couple stands near the window in a calm, connected conversation. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "peaceful",
+          "background": "apartment living room by a window in warm evening light",
           "objects": [
-            "laptop"
+            "window",
+            "sofa"
           ]
         }
       }
@@ -479,13 +504,13 @@
   "short": {
     "title": "Why She Feels Lonely Even When He Is Beside Her #Shorts",
     "narration": "They sat at the same table every night, but she felt lonely. Their conversations were mostly about bills, groceries, and tomorrow's schedule. When she shared a worry, he offered a solution. He thought he was helping; she wanted him to understand how she felt first. She finally said, “Can you listen for a minute before trying to fix it?” That simple request changed the conversation. Emotional closeness is not measured by how many hours two people share a room. It also needs attention, curiosity, and honest listening. Try naming the kind of support you need: listening, reassurance, or practical help. Clear requests make emotional connection easier to build. And remember, both partners need room to speak. Feeling understood should not be a one-way responsibility. The full story is on my channel. Follow for more relationship stories.",
-    "description": "A concise relationship story about a woman feels emotionally unseen in a long-term relationship; the story distinguishes physical presence from emotional connection and explores a direct conversation. The Short offers one practical insight and an everyday example without assuming that one action reveals everything about a person's feelings. For the fuller story, context, and conversation, watch the long video on this channel.",
+    "description": "This short relationship story follows a woman who feels lonely even when she and her partner are sitting at the same table every night. Their conversations have become lists of bills, groceries, and tomorrow's schedule, and when she shares a worry he offers a quick solution. She finally asks him to listen for a minute before trying to fix it, and that simple request begins to change the conversation. The Short offers one practical insight and an everyday example without assuming that a single habit reveals everything about a person's feelings. It shows why emotional closeness is not measured by hours in the same room, why naming the support you need — listening, reassurance, or practical help — makes connection easier to build, and why both partners need room to speak. For the fuller story, context, and conversation, watch the long video on this channel.",
     "tags": [
       "shorts",
+      "emotional loneliness",
       "relationships",
-      "love",
-      "dating",
-      "couples"
+      "couples",
+      "communication"
     ],
     "target_seconds": 60,
     "scenes": [
@@ -494,11 +519,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in car interior at night: the man and woman are sitting apart and looking toward each other. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "warm",
-          "background": "car interior at night",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table at night: the couple sits with a calendar and two cups, talking about logistics, a quiet distance between them. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "tired",
+          "background": "apartment kitchen at night",
           "objects": [
-            "flowers"
+            "table",
+            "calendar"
           ]
         }
       },
@@ -506,12 +532,12 @@
         "narration": "When she shared a worry, he offered a solution. He thought he was helping; she wanted him to understand how she felt first.",
         "camera": "pan_right",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in bedroom at night: the woman is looking toward the doorway. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "peaceful",
-          "background": "bedroom at night",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks about a worry while the man offers a quick solution, both on the sofa. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "worried",
+          "background": "apartment living room at evening",
           "objects": [
-            "jacket"
+            "sofa"
           ]
         }
       },
@@ -519,12 +545,12 @@
         "narration": "She finally said, “Can you listen for a minute before trying to fix it?” That simple request changed the conversation.",
         "camera": "pan_up",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in quiet evening interior: the man is sitting with his phone resting on the table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "worried",
-          "background": "quiet evening interior",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman speaks clearly to the man on the sofa, and he pauses to listen. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "umbrella"
+            "sofa"
           ]
         }
       },
@@ -533,11 +559,11 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in coffee shop by a rainy window: the man and woman are sharing a quiet moment at a table. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "thoughtful",
-          "background": "coffee shop by a rainy window",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man listens closely to the woman on the sofa, both engaged. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "mirror"
+            "sofa"
           ]
         }
       },
@@ -546,11 +572,12 @@
         "camera": "pan_down",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in car interior at night: the woman is sitting quietly and reflecting. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "sad",
-          "background": "car interior at night",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits on the sofa speaking clearly and calmly, a cup of tea beside her. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "clock"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -559,11 +586,11 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in bedroom at night: the man and woman are standing near a window in a careful conversation. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "confused",
-          "background": "bedroom at night",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits on the sofa, both talking and listening, mutual and open. The man: A 35-year-old man with an oval face, thick dark hair with a few silver strands at the temples, short beard, brown eyes, an average build, wearing a light-grey sweater and dark trousers, with a small dimple in his chin. The woman: A 33-year-old woman with a long oval face, shoulder-length black hair with soft layers, dark hazel eyes, a slim build, wearing a dark-green blouse, blue jeans, and a delicate pendant, with a faint freckle cluster across her nose. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "window"
+            "sofa"
           ]
         }
       },
@@ -572,10 +599,13 @@
         "camera": "pan_left",
         "visual": {
           "character": "none",
-          "action": "Wide environmental establishing shot of quiet evening interior, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "hurt",
-          "background": "quiet evening interior",
-          "objects": []
+          "action": "Wide environmental shot of an apartment living room at evening, no people: a sofa, a warm lamp, and a window with evening light, quiet and settled. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "neutral",
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa",
+            "window"
+          ]
         }
       }
     ],
