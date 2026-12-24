@@ -22,14 +22,14 @@
   "long": {
     "title": "The Secret That Changed the Relationship",
     "narration": "On a quiet Sunday morning, Lena opened a bank statement on the laptop and noticed a large transfer she did not recognize. Her partner, Adam, had not mentioned it. At first, she wondered whether it was a routine payment. Then she saw the date and realized the money had been moved from their shared savings. When she asked Adam about it, he paused before explaining that he had used the money to help a relative with a debt. He said he intended to replace it before she noticed. He had not wanted to start an argument during an already stressful month. Lena was not angry only about the amount. She was shaken because they had agreed to discuss major decisions involving their shared savings. Adam insisted that his intention had been generous. Lena did not question that he wanted to help, but she questioned why he had made the decision alone. Their first conversation became tense. Adam focused on the family emergency; Lena kept returning to the fact that he had hidden the transfer. Both were talking about something real, but they were not answering the same question. One was explaining the reason; the other was asking about trust. After a night apart in the spare room, they agreed to speak when they were calmer. Lena wrote down what she needed to understand. She asked how much had been transferred, whether more money was involved, and what plan existed to restore the shared savings. Adam answered each question. He admitted that he had feared Lena would say no, and that he had chosen secrecy instead of having a difficult conversation. Lena told him that the secrecy had made the situation more serious. If he had asked, they could have discussed what help they could afford. Adam apologized without calling her controlling. He acknowledged that a shared account required shared decisions, even when he believed his reason was good. Still, Lena did not feel ready to move on. An apology could begin repair, but it could not instantly restore the confidence she had lost. They reviewed their finances together and agreed on a repayment schedule. They also set a clear threshold for decisions that required both partners' agreement. That evening, Lena explained that she wanted to understand how they would handle the next difficult request from a relative, not just this one. Trust is shaped not only by what someone intended, but also by whether they are honest when the truth is uncomfortable. If this story feels familiar, consider liking the video and subscribing for more relationship stories. Adam said he would bring future requests to her before making promises. Lena agreed to listen seriously, while keeping the right to say what was financially realistic. They also decided to keep a small personal spending amount for each of them, so every ordinary purchase would not become a negotiation. The arrangement was not about surveillance. It was about making expectations visible and reducing the chance that either person felt forced to hide a decision. Over the next weeks, Adam followed the repayment plan. He showed Lena the transfers and told her when a payment date needed to change. Lena noticed the consistency, but she also paid attention to how he responded when she asked questions. Defensiveness would have reopened the wound. One month later, another family request arrived. Adam did not answer immediately. He told the relative he needed to discuss it with Lena first. That moment mattered more than a grand promise. It showed that the new agreement could influence a real decision. Lena still had moments of doubt. She reminded herself that rebuilding trust is a process, not a demand to stop feeling hurt on a deadline. Adam learned that protecting someone from an uncomfortable conversation can become a form of disrespect when it removes their choice. Lena learned that a clear financial agreement could support emotional security, because both people knew what decisions were shared. Some couples may need outside help to work through serious breaches of trust, especially when secrecy is repeated or financial safety is affected. There is no universal timetable for forgiveness. The person who was hurt gets to decide what information and consistency they need. Adam could not ask Lena to trust him simply because he regretted the choice. He could only behave in ways that made trust more reasonable over time. They did not pretend the transfer had never happened. They treated it as a turning point that required clearer boundaries and more honest conversations. Have you experienced this? Leave a comment about what helped you. Next, watch “Why She Feels Lonely Even When He Is Beside Her.”",
-    "description": "This romantic relationship story explores a woman discovers her partner hid a significant financial decision; the story focuses on trust, honesty, and rebuilding transparency rather than quick forgiveness. It follows two partners through the moments that make the situation difficult, the assumptions that deepen the distance, and the conversation that helps them see what is really happening. Rather than treating one behavior as proof of someone's feelings or intentions, the story considers several possible explanations and focuses on what the partners can communicate, observe, and decide together.\n\nThe central message is practical: emotional connection depends on honesty, respect, and actions that match words over time. There is no single script that works for every couple, and a meaningful outcome does not always mean staying together. The goal is to recognize the pattern more clearly and make a thoughtful next decision.",
+    "description": "This romantic relationship story explores how a woman discovers her partner hid a significant financial decision, and how the couple works through trust, honesty, and rebuilding transparency rather than rushing toward quick forgiveness. It follows the discovery on a quiet Sunday morning, the tense first conversation in which one partner explains his reason while the other asks about trust, the difficult questions that follow, and the practical agreement they build together. Rather than treating one mistake as proof of someone's character or a reason to end the relationship immediately, the story considers what honesty requires, how secrecy affects shared decisions, and what consistent behavior over time can and cannot repair.\n\nThe central message is practical: good intentions do not remove the need for honesty, and an apology can begin repair without instantly restoring confidence. There is no universal timetable for forgiveness, and the person who was hurt gets to decide what information and consistency they need. The goal is to recognize the pattern clearly, make expectations visible, and decide what kind of relationship can be rebuilt — if it can be rebuilt at all.",
     "tags": [
-      "romantic relationships",
-      "relationship advice",
+      "financial infidelity",
+      "trust",
+      "secrecy",
+      "money and relationships",
       "couples",
-      "emotional connection",
-      "communication",
-      "dating and love"
+      "romantic relationships"
     ],
     "target_seconds": 300,
     "scenes": [
@@ -37,12 +37,14 @@
         "narration": "On a quiet Sunday morning, Lena opened a bank statement on the laptop and noticed a large transfer she did not recognize. Her partner, Adam, had not mentioned it.",
         "camera": "zoom_in",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "relieved",
-          "background": "park path in late afternoon",
+          "character": "woman",
+          "action": "Medium single cinematic shot at an apartment kitchen table on a quiet Sunday morning: the woman sits with an open laptop showing a bank statement, one hand resting on the keyboard, her brow furrowed as she reads. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "book"
+            "laptop",
+            "coffee cup",
+            "table"
           ]
         }
       },
@@ -50,12 +52,13 @@
         "narration": "At first, she wondered whether it was a routine payment. Then she saw the date and realized the money had been moved from their shared savings.",
         "camera": "pan_left",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in apartment balcony: the man and woman are standing near a window in a careful conversation. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "longing",
-          "background": "apartment balcony",
+          "character": "woman",
+          "action": "Over-the-shoulder medium shot at the apartment kitchen table in the morning: over the woman's shoulder the laptop screen shows a bank statement with a highlighted transfer, and her hand hovers near the trackpad as she notices the date. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "flowers"
+            "laptop",
+            "table"
           ]
         }
       },
@@ -63,12 +66,14 @@
         "narration": "When she asked Adam about it, he paused before explaining that he had used the money to help a relative with a debt.",
         "camera": "zoom_out",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "warm",
-          "background": "grocery store",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the morning: the woman has turned the laptop toward the man and is asking a question, while the man pauses with a hesitant, worried expression, one hand resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "jacket"
+            "laptop",
+            "table",
+            "coffee cup"
           ]
         }
       },
@@ -76,23 +81,27 @@
         "narration": "He said he intended to replace it before she noticed. He had not wanted to start an argument during an already stressful month.",
         "camera": "pan_right",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of city street at dusk, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
-          "expression": "peaceful",
-          "background": "city street at dusk",
-          "objects": []
+          "character": "man",
+          "action": "Medium single cinematic shot in an apartment living room in the morning: the man stands near the window holding his phone, looking away with a guarded, ashamed expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "guarded",
+          "background": "apartment living room in the morning",
+          "objects": [
+            "phone",
+            "window"
+          ]
         }
       },
       {
         "narration": "Lena was not angry only about the amount. She was shaken because they had agreed to discuss major decisions involving their shared savings.",
         "camera": "pan_up",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "worried",
-          "background": "park path in late afternoon",
+          "character": "woman",
+          "action": "Medium single cinematic shot at the apartment kitchen table in the morning: the woman sits with the open laptop, one hand pressed to her mouth, her expression hurt as she looks at the screen. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "mirror"
+            "laptop",
+            "table"
           ]
         }
       },
@@ -100,12 +109,13 @@
         "narration": "Adam insisted that his intention had been generous. Lena did not question that he wanted to help, but she questioned why he had made the decision alone.",
         "camera": "zoom_in",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "thoughtful",
-          "background": "apartment balcony",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room in the afternoon: the man gestures defensively with an open palm while the woman sits on the sofa, calm but hurt, watching him. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "guarded",
+          "background": "apartment living room in the afternoon",
           "objects": [
-            "clock"
+            "sofa",
+            "window"
           ]
         }
       },
@@ -113,12 +123,13 @@
         "narration": "Their first conversation became tense. Adam focused on the family emergency; Lena kept returning to the fact that he had hidden the transfer.",
         "camera": "pan_down",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "grocery store",
+          "character": "couple",
+          "action": "Wide two-person cinematic shot in an apartment kitchen in the evening: the couple sits at the table, the man leaning forward explaining something urgent, the woman turned toward him with a tense, hurt expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "window"
+            "table",
+            "coffee cup"
           ]
         }
       },
@@ -127,11 +138,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sharing a quiet moment at a table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man speaks with one hand raised while the woman looks down at her tea cup, both talking past each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
           "expression": "confused",
-          "background": "city street at dusk",
+          "background": "apartment living room at evening",
           "objects": [
-            "chair"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -139,12 +151,14 @@
         "narration": "After a night apart in the spare room, they agreed to speak when they were calmer. Lena wrote down what she needed to understand.",
         "camera": "pan_left",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "park path in late afternoon",
+          "character": "woman",
+          "action": "Medium single cinematic shot in a spare bedroom at night: the woman sits on the edge of the bed with a small book open on her knee, writing carefully in the lamplight, her expression thoughtful. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "bedroom at night",
           "objects": [
-            "sofa"
+            "book",
+            "bed",
+            "window"
           ]
         }
       },
@@ -152,12 +166,14 @@
         "narration": "She asked how much had been transferred, whether more money was involved, and what plan existed to restore the shared savings.",
         "camera": "zoom_out",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "neutral",
-          "background": "apartment balcony",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the morning: the woman holds a written list in a small book beside the open laptop and asks a direct question, while the man sits across from her answering. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "bed"
+            "laptop",
+            "book",
+            "table"
           ]
         }
       },
@@ -166,11 +182,13 @@
         "camera": "pan_right",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "tired",
-          "background": "grocery store",
+          "action": "Medium single cinematic shot at an apartment kitchen table in the morning: the man sits with his hands clasped on the table, looking down with an honest, worried expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "worried",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "table"
+            "coffee cup",
+            "table",
+            "phone"
           ]
         }
       },
@@ -178,11 +196,14 @@
         "narration": "Lena told him that the secrecy had made the situation more serious. If he had asked, they could have discussed what help they could afford.",
         "camera": "pan_up",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of city street at dusk, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
-          "expression": "hopeful",
-          "background": "city street at dusk",
-          "objects": []
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room in the morning: the woman speaks clearly and steadily while the man listens from the sofa with a serious expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment living room in the morning",
+          "objects": [
+            "sofa",
+            "window"
+          ]
         }
       },
       {
@@ -190,11 +211,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "relieved",
-          "background": "park path in late afternoon",
+          "action": "Medium two-person cinematic shot in an apartment living room in the morning: the man leans forward on the sofa, apologizing sincerely, while the woman listens with a guarded, thoughtful expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room in the morning",
           "objects": [
-            "letter"
+            "sofa",
+            "coffee cup"
           ]
         }
       },
@@ -203,11 +225,12 @@
         "camera": "pan_down",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "longing",
-          "background": "apartment balcony",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman stands by the window with her arms loosely crossed, looking out with a hurt, thoughtful expression. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "hurt",
+          "background": "apartment living room at evening",
           "objects": [
-            "photo"
+            "window",
+            "sofa"
           ]
         }
       },
@@ -215,12 +238,14 @@
         "narration": "They reviewed their finances together and agreed on a repayment schedule. They also set a clear threshold for decisions that required both partners' agreement.",
         "camera": "zoom_in",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "warm",
-          "background": "grocery store",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the couple sits side by side with the laptop and a calendar open between them, reviewing numbers together with focused, calm expressions. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "phone"
+            "laptop",
+            "calendar",
+            "table"
           ]
         }
       },
@@ -229,11 +254,12 @@
         "camera": "pan_left",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sharing a quiet moment at a table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "peaceful",
-          "background": "city street at dusk",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the woman sits forward on the sofa, explaining something carefully, while the man listens with a thoughtful expression, a tea cup on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "coffee cup"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -241,12 +267,14 @@
         "narration": "Trust is shaped not only by what someone intended, but also by whether they are honest when the truth is uncomfortable.",
         "camera": "zoom_out",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "worried",
-          "background": "park path in late afternoon",
+          "character": "man",
+          "action": "Medium single cinematic shot in an apartment kitchen at evening: the man stands by the counter with a coffee cup, looking down in quiet reflection, his expression thoughtful and slightly ashamed. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "laptop"
+            "coffee cup",
+            "window",
+            "table"
           ]
         }
       },
@@ -254,12 +282,13 @@
         "narration": "If this story feels familiar, consider liking the video and subscribing for more relationship stories.",
         "camera": "pan_right",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "thoughtful",
-          "background": "apartment balcony",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the morning: the couple sits with coffee cups between them, talking quietly and calmly, both warm and relaxed. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "car keys"
+            "coffee cup",
+            "table"
           ]
         }
       },
@@ -267,12 +296,13 @@
         "narration": "Adam said he would bring future requests to her before making promises. Lena agreed to listen seriously, while keeping the right to say what was financially realistic.",
         "camera": "pan_up",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "grocery store",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man speaks with a sincere, hopeful expression, his phone resting on the table, while the woman listens carefully. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "apartment living room at evening",
           "objects": [
-            "book"
+            "sofa",
+            "phone"
           ]
         }
       },
@@ -280,11 +310,15 @@
         "narration": "They also decided to keep a small personal spending amount for each of them, so every ordinary purchase would not become a negotiation.",
         "camera": "zoom_in",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of city street at dusk, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
-          "expression": "confused",
-          "background": "city street at dusk",
-          "objects": []
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the couple sits with two wallets and two phones on the table between them, agreeing on something practical with thoughtful expressions. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
+          "objects": [
+            "wallet",
+            "phone",
+            "table"
+          ]
         }
       },
       {
@@ -292,11 +326,12 @@
         "camera": "pan_down",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "park path in late afternoon",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits on the sofa with a calendar and a small book on the table, talking calmly, both warm and open. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "jacket"
+            "calendar",
+            "sofa"
           ]
         }
       },
@@ -304,12 +339,14 @@
         "narration": "Over the next weeks, Adam followed the repayment plan. He showed Lena the transfers and told her when a payment date needed to change.",
         "camera": "zoom_in",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "neutral",
-          "background": "apartment balcony",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the morning: the man turns the laptop toward the woman, showing her a transfer, while she leans in to look, both hopeful and steady. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "hopeful",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "umbrella"
+            "laptop",
+            "phone",
+            "table"
           ]
         }
       },
@@ -317,12 +354,13 @@
         "narration": "Lena noticed the consistency, but she also paid attention to how he responded when she asked questions. Defensiveness would have reopened the wound.",
         "camera": "pan_left",
         "visual": {
-          "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "tired",
-          "background": "grocery store",
+          "character": "woman",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits on the sofa with a tea cup, watching quietly with a thoughtful, attentive expression. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "mirror"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -330,12 +368,13 @@
         "narration": "One month later, another family request arrived. Adam did not answer immediately. He told the relative he needed to discuss it with Lena first.",
         "camera": "zoom_out",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sharing a quiet moment at a table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "hopeful",
-          "background": "city street at dusk",
+          "character": "man",
+          "action": "Medium single cinematic shot in an apartment living room in the morning: the man stands by the window holding his phone, pausing before he answers, his expression thoughtful. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room in the morning",
           "objects": [
-            "clock"
+            "phone",
+            "window"
           ]
         }
       },
@@ -344,11 +383,12 @@
         "camera": "pan_right",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man speaks with a calm, steady expression, his phone in hand, while the woman listens and looks relieved. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
           "expression": "relieved",
-          "background": "park path in late afternoon",
+          "background": "apartment living room at evening",
           "objects": [
-            "window"
+            "sofa",
+            "phone"
           ]
         }
       },
@@ -357,11 +397,12 @@
         "camera": "pan_up",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "longing",
-          "background": "apartment balcony",
+          "action": "Medium single cinematic shot in a bedroom at night: the woman sits on the edge of the bed with the window behind her, looking down with a sad, thoughtful expression. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "sad",
+          "background": "bedroom at night",
           "objects": [
-            "chair"
+            "bed",
+            "window"
           ]
         }
       },
@@ -370,11 +411,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "warm",
-          "background": "grocery store",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the man sits on the sofa with an old photo resting on the table in front of him, looking thoughtful and reflective. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "sofa"
+            "sofa",
+            "photo"
           ]
         }
       },
@@ -382,11 +424,15 @@
         "narration": "Lena learned that a clear financial agreement could support emotional security, because both people knew what decisions were shared.",
         "camera": "pan_down",
         "visual": {
-          "character": "none",
-          "action": "Wide environmental establishing shot of city street at dusk, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people.",
+          "character": "woman",
+          "action": "Medium single cinematic shot at an apartment kitchen table in the morning: the woman sits with the laptop and a calendar open, looking calm and settled. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
           "expression": "peaceful",
-          "background": "city street at dusk",
-          "objects": []
+          "background": "apartment kitchen in morning light",
+          "objects": [
+            "laptop",
+            "calendar",
+            "table"
+          ]
         }
       },
       {
@@ -394,11 +440,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "worried",
-          "background": "park path in late afternoon",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits facing each other on the sofa, having a serious, respectful conversation, both thoughtful. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "table"
+            "sofa",
+            "tea cup"
           ]
         }
       },
@@ -407,11 +454,12 @@
         "camera": "pan_left",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits in a chair by the window, calm and steady, looking ahead with a thoughtful expression. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
           "expression": "thoughtful",
-          "background": "apartment balcony",
+          "background": "apartment living room at evening",
           "objects": [
-            "calendar"
+            "window",
+            "chair"
           ]
         }
       },
@@ -420,11 +468,12 @@
         "camera": "zoom_out",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
-          "expression": "sad",
-          "background": "grocery store",
+          "action": "Medium single cinematic shot in an apartment kitchen at evening: the man sits at the table with a coffee cup, looking sincere and reflective. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "letter"
+            "coffee cup",
+            "table"
           ]
         }
       },
@@ -433,11 +482,12 @@
         "camera": "pan_right",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sharing a quiet moment at a table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "confused",
-          "background": "city street at dusk",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the couple sits close together on the sofa, talking honestly, both warm and calm. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "warm",
+          "background": "apartment living room at evening",
           "objects": [
-            "photo"
+            "sofa",
+            "window"
           ]
         }
       },
@@ -446,11 +496,12 @@
         "camera": "pan_up",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
-          "expression": "hurt",
-          "background": "park path in late afternoon",
+          "action": "Medium two-person cinematic shot in an apartment living room by a window in warm evening light: the couple stands near the window in a calm, reflective conversation, both peaceful. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions.",
+          "expression": "peaceful",
+          "background": "apartment living room by a window in warm evening light",
           "objects": [
-            "phone"
+            "window",
+            "sofa"
           ]
         }
       }
@@ -466,13 +517,13 @@
   "short": {
     "title": "The Secret That Changed the Relationship #Shorts",
     "narration": "The money was not the only thing that hurt. She discovered that her partner had moved it from their shared savings without telling her. He said he was trying to help a relative and wanted to avoid an argument. She heard something else: he had made a shared decision alone. Good intentions do not remove the need for honesty. In a shared financial life, both people deserve a say in major decisions. Repair required clear answers, a repayment plan, and a new agreement about what decisions needed both partners' approval. Trust returns through consistent behavior, not through pressure to forgive quickly. A promise to change is only a beginning. The important evidence is whether the new agreement is followed when the next difficult choice appears. The full story is on my channel. Follow for more relationship stories.",
-    "description": "A concise relationship story about a woman discovers her partner hid a significant financial decision; the story focuses on trust, honesty, and rebuilding transparency rather than quick forgiveness. The Short offers one practical insight and an everyday example without assuming that one action reveals everything about a person's feelings. For the fuller story, context, and conversation, watch the long video on this channel.",
+    "description": "This short relationship story follows a woman who discovers her partner moved money from their shared savings without telling her. His reason was generous — helping a relative — but the secrecy turned a family problem into a question of trust. The Short offers one practical insight and an everyday example without assuming that a single decision reveals everything about a person's intentions. It shows why good intentions do not remove the need for honesty, why both partners deserve a say in major shared decisions, and why repair usually requires clear answers, a repayment plan, and a new agreement about what needs both partners' approval. Trust returns through consistent behavior, not through pressure to forgive quickly. For the fuller story, context, and conversation, watch the long video on this channel. The full video explores the pattern behind the short scene and offers a practical way to discuss expectations without turning one mistake into a verdict on the relationship.",
     "tags": [
       "shorts",
+      "trust",
       "relationships",
-      "love",
-      "dating",
-      "couples"
+      "couples",
+      "financial infidelity"
     ],
     "target_seconds": 60,
     "scenes": [
@@ -480,12 +531,13 @@
         "narration": "The money was not the only thing that hurt. She discovered that her partner had moved it from their shared savings without telling her.",
         "camera": "zoom_out",
         "visual": {
-          "character": "couple",
-          "action": "Medium two-person cinematic shot in park path in late afternoon: the man and woman are sitting apart and looking toward each other. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "relieved",
-          "background": "park path in late afternoon",
+          "character": "woman",
+          "action": "Medium single cinematic shot at an apartment kitchen table in the morning: the woman sits with an open laptop and a bank statement, looking hurt and worried. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "hurt",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "book"
+            "laptop",
+            "table"
           ]
         }
       },
@@ -493,12 +545,13 @@
         "narration": "He said he was trying to help a relative and wanted to avoid an argument. She heard something else: he had made a shared decision alone.",
         "camera": "pan_right",
         "visual": {
-          "character": "woman",
-          "action": "Medium single cinematic shot in apartment balcony: the woman is looking toward the doorway. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "longing",
-          "background": "apartment balcony",
+          "character": "couple",
+          "action": "Medium two-person cinematic shot in an apartment living room in the morning: the man explains with one hand raised while the woman sits on the sofa, listening with a hurt expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "hurt",
+          "background": "apartment living room in the morning",
           "objects": [
-            "flowers"
+            "sofa",
+            "window"
           ]
         }
       },
@@ -507,11 +560,13 @@
         "camera": "pan_up",
         "visual": {
           "character": "man",
-          "action": "Medium single cinematic shot in grocery store: the man is sitting with his phone resting on the table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "warm",
-          "background": "grocery store",
+          "action": "Medium single cinematic shot at an apartment kitchen table in the morning: the man sits with his phone and a coffee cup, looking down with a regretful, thoughtful expression. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen in morning light",
           "objects": [
-            "jacket"
+            "phone",
+            "coffee cup",
+            "table"
           ]
         }
       },
@@ -520,11 +575,13 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in city street at dusk: the man and woman are sharing a quiet moment at a table. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "peaceful",
-          "background": "city street at dusk",
+          "action": "Medium two-person cinematic shot at an apartment kitchen table in the evening: the couple sits together with the laptop and a calendar, agreeing on a plan with focused expressions. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "thoughtful",
+          "background": "apartment kitchen at evening",
           "objects": [
-            "umbrella"
+            "laptop",
+            "calendar",
+            "table"
           ]
         }
       },
@@ -533,11 +590,12 @@
         "camera": "pan_down",
         "visual": {
           "character": "woman",
-          "action": "Medium single cinematic shot in park path in late afternoon: the woman is sitting quietly and reflecting. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "worried",
-          "background": "park path in late afternoon",
+          "action": "Medium single cinematic shot in an apartment living room at evening: the woman sits on the sofa by the window, looking thoughtful. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Photorealistic adult, natural expression, realistic skin texture, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "thoughtful",
+          "background": "apartment living room at evening",
           "objects": [
-            "mirror"
+            "sofa",
+            "window"
           ]
         }
       },
@@ -546,11 +604,12 @@
         "camera": "zoom_in",
         "visual": {
           "character": "couple",
-          "action": "Medium two-person cinematic shot in apartment balcony: the man and woman are standing near a window in a careful conversation. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "thoughtful",
-          "background": "apartment balcony",
+          "action": "Medium two-person cinematic shot in an apartment living room at evening: the man holds his phone and turns to the woman before answering, both calm and hopeful. The man: A 36-year-old man with a square face, short sandy-blond hair, close-trimmed beard, grey-blue eyes, a broad build, wearing a slate-blue button-down shirt and dark jeans, with a faint crease across his forehead. The woman: A 33-year-old woman with a rounded face, shoulder-length honey-brown hair, warm brown eyes, a curvy average build, wearing a burgundy sweater, black trousers, and simple stud earrings, with a small mole near her right temple. Natural body language, realistic skin texture, photorealistic adults, professional cinematic lighting, realistic proportions. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "hopeful",
+          "background": "apartment living room at evening",
           "objects": [
-            "clock"
+            "sofa",
+            "phone"
           ]
         }
       },
@@ -559,10 +618,14 @@
         "camera": "pan_left",
         "visual": {
           "character": "none",
-          "action": "Wide environmental establishing shot of grocery store, with a quiet lived-in atmosphere, natural practical lighting, realistic contemporary setting, cinematic photorealism, no people. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
-          "expression": "sad",
-          "background": "grocery store",
-          "objects": []
+          "action": "Wide environmental shot of an apartment living room at evening, no people: a sofa, a warm lamp, and a calendar and phone resting on the table, quiet and settled. Vertical 9:16 framing, subject centered, keep important visual content within the central vertical composition.",
+          "expression": "neutral",
+          "background": "apartment living room at evening",
+          "objects": [
+            "sofa",
+            "calendar",
+            "phone"
+          ]
         }
       }
     ],
