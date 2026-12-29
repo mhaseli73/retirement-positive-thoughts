@@ -54,6 +54,11 @@ jobs:
           TTS_VOICE: en-US-AvaNeural
           TTS_RATE: "-4%"
           YT_PRIVACY_STATUS: public
+          # Image QA: local checks always run (zero Cloudflare cost).
+          # Vision checks are opt-in and capped. 55 covers up to 40 long + 9 short + 2 thumbnails.
+          VISION_CHECK: "1"
+          MAX_VISION_CALLS: "55"
+          MAX_REPAIRS: "1"
 
       - name: Commit package usage and history
         if: success()
