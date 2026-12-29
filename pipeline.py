@@ -8,6 +8,7 @@ from pathlib import Path
 
 import library_runner
 import visual_fetcher
+import check_images
 import voiceover_generator
 import video_renderer
 import thumbnail_generator
@@ -19,7 +20,8 @@ KEEP = {"decision_history.json", "bgm.mp3", "bgm1.mp3", "bgm2.mp3", "bgm3.mp3"}
 RESUME_HOURS = 12
 STEPS = [
     ("Select prepared video package", library_runner.main),
-    ("Draw local illustrations", visual_fetcher.main),
+    ("Generate scene illustrations", visual_fetcher.main),
+    ("Check and repair images", check_images.auto_repair),
     ("Generate voiceover", voiceover_generator.main),
     ("Render videos", video_renderer.main),
     ("Generate thumbnails", thumbnail_generator.main),
@@ -59,11 +61,11 @@ def clean_generated_files():
         # so tracked files under output/ are never touched by the cleanup pass.
         if item.suffix.lower() == ".mp3" or item.name in KEEP:
             continue
-        shutil.rmtree(item) if item.is_dir() else item.unlink() 
+        shutil.rmtree(item) if item.is_dir() else item.unlink()
 
 
 def run_pipeline():
-    print("Starting prepared-library Money Explained pipeline (no generative image/text APIs).", flush=True)
+    print("Starting prepared-library Romantic Story pipeline (Cloudflare FLUX illustrations).", flush=True)
     state = load_state()
     if state:
         print(f"Resuming unfinished run. Completed: {state['done']}", flush=True)
