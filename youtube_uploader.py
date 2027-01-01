@@ -100,18 +100,31 @@ def upload_video(youtube, file_path, title, description, tags, thumbnail_path, i
             "title": make_title(title, is_short),
             "description": make_description(description),
             "tags": make_tags(tags),
-            "categoryId": "24",  # Entertainment (romantic story channel)
+            "categoryId": "27",  # Education
             "defaultLanguage": "en",
             "defaultAudioLanguage": "en",
         },
         "status": {
             "privacyStatus": privacy,
             "selfDeclaredMadeForKids": False,
+            # Realistic AI-generated scenes are used, so the YouTube Studio
+            # "Was AI used to generate or edit your content?" answer is Yes.
+            # In Studio the matching category is:
+            # "Generate a realistic-looking scene that didn't actually occur".
+            "containsSyntheticMedia": True,
+        },
+        # Paid promotion = No. This is a top-level field, NOT inside status.
+        "paidProductPlacementDetails": {
+            "hasPaidProductPlacement": False,
         },
     }
 
     media = MediaFileUpload(file_path, chunksize=-1, resumable=True, mimetype="video/mp4")
-    request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
+    request = youtube.videos().insert(
+        part="snippet,status,paidProductPlacementDetails",
+        body=body,
+        media_body=media,
+    )
 
     response = None
     while response is None:
@@ -158,13 +171,13 @@ def main():
     if "long" not in state and long_video.exists():
         script = read_script(output_dir, "long")
         title = script.get("title") or topic
-        
+
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
             hashtags = "#love #relationships #dating"
-            
+
         # 2. Get AI description and CUT IT at 4000 chars to protect the disclaimer
         ai_desc = script.get("description") or f"A romantic story about {topic}. {angle}"
         if len(ai_desc) > 4000:
@@ -176,10 +189,10 @@ def main():
             + ai_desc
             + f"\n\n{DISCLAIMER}"
         )
-        
+
         # 4. Combine AI tags with romance base tags for backend SEO
         tags = ai_tags + ["love", "relationships", "dating", "romantic relationships"]
-        
+
         state["long"] = upload_video(youtube, str(long_video), title, description, tags,
                                      output_dir / "long_thumbnail.jpg", is_short=False)
         save_json(STATE_FILE, state)
@@ -189,13 +202,13 @@ def main():
     if "short" not in state and short_video.exists():
         script = read_script(output_dir, "short")
         title = script.get("title") or "The Relationship Story You'll Recognize"
-        
+
         # 1. Extract AI tags and create dynamic hashtags
         ai_tags = script.get("tags") or []
         hashtags = " ".join([f"#{t.replace(' ', '').replace('-', '')}" for t in ai_tags[:3]])
         if not hashtags:
             hashtags = "#shorts #love #relationships"
-            
+
         # 2. Get AI description and CUT IT at 4000 chars
         ai_desc = script.get("description") or f"A short relationship story about {topic}. {angle}"
         if len(ai_desc) > 4000:
@@ -209,10 +222,10 @@ def main():
         if state.get("long"):
             description += f"\n\nFull video: https://youtu.be/{state['long']}"
         description += f"\n\n{DISCLAIMER}"
-        
+
         # 4. Combine AI tags with romance base tags
         tags = ai_tags + ["shorts", "love", "relationships"]
-        
+
         state["short"] = upload_video(youtube, str(short_video), title, description, tags,
                                       output_dir / "short_thumbnail.jpg", is_short=True)
         save_json(STATE_FILE, state)
